@@ -1,0 +1,1147 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#070a12">
+<title>REimagined Events | House, Disco, Balearic, REworks</title>
+<meta name="description" content="REimagined Events: House, Disco, Balearic and REworks. Seasonal events at The Oatsheaf, Fleet, and a year-round community in between.">
+<link rel="canonical" href="https://reimaginedevents.co.uk/">
+<!-- Share preview (Facebook, WhatsApp, X). Image links must be full URLs on the live domain. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REimagined Events">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://reimaginedevents.co.uk/">
+<meta property="og:title" content="REimagined Events | House, Disco, Balearic, REworks">
+<meta property="og:description" content="REimagined Events: House, Disco, Balearic and REworks. Seasonal events at The Oatsheaf, Fleet, and a year-round community in between.">
+<meta property="og:image" content="https://reimaginedevents.co.uk/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="REimagined Events: House, Disco, Balearic, REworks. The Oat Sheaf, Fleet.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+/* Layout concept: dark club-night page. Sunset crowd hero with a giant REimagined wordmark,
+   a rotating RE word as the one moving moment, then posters as the main content. */
+:root{
+  --ink:#070a12;        /* navy-black from the deck */
+  --ink-2:#0e1320;
+  --ink-3:#151b2c;
+  --line:rgba(255,255,255,.12);
+  --fg:#f6f2ee;
+  --mute:#a7acba;
+  --re:#ff4a12;         /* the RE orange */
+  --ember:#ff9a3c;
+  --display:"Montserrat","Helvetica Neue",Arial,sans-serif;
+  --script:"Yellowtail","Brush Script MT",cursive;
+  --gut:clamp(16px,4vw,48px);
+  --max:1240px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--fg);font-family:var(--display);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--gut)}
+.eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--re);margin:0 0 14px}
+h1,h2,h3{margin:0;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(2rem,5vw,3.6rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:700;line-height:1.2}
+p{margin:0}
+.re{color:var(--re)}
+.lede{color:var(--mute);max-width:56ch;font-size:1.05rem}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:2px solid var(--re);background:var(--re);color:#fff;transition:transform .2s,background .2s,color .2s;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-2px);background:#ff6a3a;border-color:#ff6a3a}
+.btn.ghost{background:transparent;color:var(--fg);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--fg);background:rgba(255,255,255,.06)}
+.btn.sm{padding:10px 18px;font-size:.72rem}
+
+/* logo lockup, rebuilt in live type from the deck */
+.logo{font-weight:800;letter-spacing:-.045em;line-height:1;text-decoration:none;color:var(--fg);white-space:nowrap}
+.logo b{color:var(--re);font-weight:900}
+.logo small{display:block;font-size:.3em;font-weight:700;letter-spacing:.62em;margin-top:.25em;padding-left:.1em;color:var(--fg)}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(7,10,18,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:68px}
+.top .logo{font-size:1.6rem}
+.nav{display:flex;gap:28px;margin-left:auto;align-items:center}
+.nav a{font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--mute);transition:color .2s}
+.nav a:hover{color:var(--fg)}
+.nav .btn{color:#fff}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:var(--fg);width:44px;height:44px;border-radius:12px;cursor:pointer;font-family:inherit}
+.burger span{display:block;width:18px;height:2px;background:currentColor;margin:4px auto;transition:transform .2s,opacity .2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;isolation:isolate;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0 0 0 28%;background:url("img/crowd.jpg") center 35%/cover no-repeat;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--ink) 0%,var(--ink) 30%,rgba(7,10,18,.55) 62%,rgba(7,10,18,.15) 100%),linear-gradient(0deg,var(--ink) 0%,transparent 28%)}
+.hero .wrap{padding-block:clamp(48px,9vw,110px) clamp(40px,6vw,72px);display:grid;gap:40px}
+.hero .kick{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.75rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
+.hero .kick span+span::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--re);margin-right:22px;vertical-align:middle}
+.wordmark{font-size:clamp(3.3rem,13.4vw,11.5rem);font-weight:900;letter-spacing:-.055em;line-height:.9;margin:22px 0 0;position:relative;width:fit-content}
+.wordmark b{color:var(--re);position:relative}
+.wordmark b::after{content:"";position:absolute;left:0;right:-.04em;bottom:-.1em;height:.055em;background:var(--re);transform:skewX(-24deg);border-radius:2px}
+.wordmark{text-shadow:0 4px 40px rgba(0,0,0,.45)}
+.lockup{width:fit-content;max-width:100%}
+/* EVENTS line under the wordmark, with the orange rules from the final branding */
+.events-line{display:flex;align-items:center;gap:clamp(12px,2vw,24px);margin-top:clamp(30px,4.4vw,50px);font-size:clamp(1.1rem,2.8vw,2.3rem);font-weight:800;letter-spacing:.42em;line-height:1;padding-left:.42em}
+.events-line::before,.events-line::after{content:"";flex:1;height:3px;background:var(--re);border-radius:2px}
+.swap{display:flex;align-items:baseline;gap:0;margin-top:14px;font-size:clamp(1.6rem,4.4vw,3rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;min-height:1.2em}
+.swap .re{font-weight:900}
+.swap .w{display:inline-block;transition:opacity .35s,transform .35s}
+.swap .w.out{opacity:0;transform:translateY(-.35em)}
+.swap .w.in{opacity:0;transform:translateY(.35em)}
+.swap-note{color:var(--mute);margin-top:6px;max-width:44ch;min-height:3.2em;font-size:.95rem}
+.promise{margin-top:22px;font-size:clamp(1.05rem,1.8vw,1.3rem);max-width:30ch;font-weight:500}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.script-tag{position:absolute;right:var(--gut);bottom:clamp(150px,18vw,230px);font-family:var(--script);font-size:clamp(1.6rem,3.2vw,2.8rem);color:var(--ember);line-height:1.05;transform:rotate(-7deg);text-align:right;text-shadow:0 2px 20px rgba(0,0,0,.6);pointer-events:none}
+
+/* next-event card */
+.next{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;background:rgba(14,19,32,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:16px;width:fit-content;max-width:100%}
+.next img{width:112px;aspect-ratio:3/4;object-fit:cover;border-radius:10px}
+.next .lab{font-size:.68rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--re)}
+.next h3{margin:6px 0 2px;font-size:1.3rem}
+.next .meta{color:var(--mute);font-size:.85rem}
+.count{display:flex;gap:14px;margin-top:12px;font-variant-numeric:tabular-nums}
+.count div{display:flex;flex-direction:column;align-items:flex-start;min-width:40px}
+.count strong{font-size:1.5rem;font-weight:800;line-height:1}
+.count span{font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-top:4px}
+
+/* marquee */
+.band{background:var(--re);color:#fff;overflow:hidden;transform:rotate(-1.2deg);margin:-2px -20px;position:relative;z-index:3}
+.band .track{display:flex;width:max-content;animation:slide 32s linear infinite}
+.band span{padding:14px 0;font-weight:800;font-size:1.05rem;letter-spacing:.3em;text-transform:uppercase;white-space:nowrap}
+.band span::after{content:"\2022";margin:0 1.6em}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+section{padding-block:clamp(64px,10vw,120px)}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px 40px;margin-bottom:44px}
+.sec-head .lede{max-width:44ch}
+
+/* events */
+.feature{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:center;background:linear-gradient(135deg,#1a1030 0%,var(--ink-2) 60%);border:1px solid rgba(180,140,255,.28);border-radius:26px;padding:clamp(18px,3vw,36px);margin-bottom:28px}
+.feature img{border-radius:14px;width:100%;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.feature .tag{display:inline-block;padding:6px 12px;border:1px solid rgba(180,140,255,.5);color:#cdb4ff;border-radius:999px;font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px}
+.feature h3{font-size:clamp(2rem,4.4vw,3.4rem);font-weight:800;line-height:1}
+.feature .when{margin:18px 0 6px;font-weight:700;font-size:1.1rem}
+.feature p.d{color:var(--mute);max-width:46ch;margin-top:12px}
+.feature ul{list-style:none;padding:0;margin:20px 0 26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.feature li{border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:.84rem;color:var(--mute)}
+.feature li strong{display:block;color:var(--fg);font-size:.95rem;margin-bottom:2px}
+.feature li strong i{font-style:normal;color:var(--re)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px}
+.card{display:flex;flex-direction:column;background:var(--ink-2);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);border-color:rgba(255,74,18,.6)}
+.card .ph{aspect-ratio:4/5;overflow:hidden;background:var(--ink-3)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img{transform:scale(1.04)}
+.card .bd{display:flex;flex-direction:column;gap:6px;padding:18px 20px 20px;flex:1}
+.date{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--re)}
+.card h3{font-size:1.35rem}
+.card .where{color:var(--mute);font-size:.88rem}
+.card .foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:14px}
+.chip{font-size:.65rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:5px 10px;color:var(--mute)}
+.card.soon{border-style:dashed;justify-content:center;background:repeating-linear-gradient(135deg,var(--ink-2) 0 14px,#101626 14px 28px)}
+.card.soon .bd{justify-content:center;padding:32px 24px;gap:10px}
+.card.soon .big{font-size:3rem;font-weight:900;letter-spacing:-.04em;line-height:1}
+.card.pitch{background:var(--re);border-color:var(--re);justify-content:center}
+.card.pitch .bd{padding:32px 24px;gap:12px;justify-content:center}
+.card.pitch .date{color:#fff}
+.card.pitch .btn{background:#fff;color:var(--ink);border-color:#fff;align-self:flex-start}
+.card.pitch:hover{border-color:#fff}
+[hidden]{display:none!important}
+.next.noimg{grid-template-columns:minmax(0,1fr)}
+.next.live .count{display:none}
+.feature.nopic{grid-template-columns:minmax(0,1fr)}
+.feature .btn{margin-top:24px}
+.ev-msg{border:1px dashed var(--line);border-radius:18px;padding:28px 24px;color:var(--mute);text-align:center;margin-bottom:28px}
+
+/* proof numbers */
+.proof{background:var(--ink-2);border-block:1px solid var(--line);padding-block:clamp(40px,6vw,64px)}
+.proof .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px}
+.proof .n{font-size:clamp(2.4rem,5vw,3.8rem);font-weight:900;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.proof .n small{font-size:.5em;color:var(--re);margin-left:2px}
+.proof p{color:var(--mute);font-size:.88rem;margin-top:8px;max-width:26ch}
+
+/* RE language */
+.lang-quote{font-size:clamp(1.7rem,4vw,3rem);font-weight:800;line-height:1.1;letter-spacing:-.03em;max-width:22ch;margin-bottom:48px}
+.lang-quote em{font-style:normal;color:var(--re)}
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.word{background:var(--ink);padding:26px 24px 28px;transition:background .25s}
+.word:hover{background:var(--ink-3)}
+.word .t{font-size:1.9rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+.word .t b{color:var(--re);font-weight:900}
+.word p{color:var(--mute);font-size:.88rem;margin-top:12px}
+
+/* mixes */
+.mixes{background:linear-gradient(180deg,var(--ink) 0%,var(--ink-2) 100%)}
+.mix-list{display:grid;gap:14px}
+.mix{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center;padding:14px;background:var(--ink-3);border:1px solid var(--line);border-radius:18px;transition:border-color .25s}
+.mix.on{border-color:var(--re)}
+.mix .cv{width:84px;height:84px;border-radius:12px;object-fit:cover}
+.mix h3{font-size:1.1rem}
+.mix .sub{color:var(--mute);font-size:.82rem;margin-top:2px}
+.sc-embed{display:block;width:100%;height:166px;border:0;border-radius:12px;margin-top:14px;background:var(--ink)}
+.mix.track{grid-template-columns:minmax(0,1fr)}
+.mix-more{margin-top:22px}
+.mix-more .eyebrow{margin-bottom:12px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+/* featured mix: Chapter 1 sleeve with the circular branding as the record */
+.mix-hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,64px);align-items:center;margin-bottom:22px}
+.sleeve{position:relative;width:min(72%,400px)}
+.mix-hero .mix{grid-template-columns:minmax(0,1fr) auto}
+.sleeve .cover{position:relative;z-index:2;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;outline:1px solid rgba(255,255,255,.14);outline-offset:-1px;box-shadow:14px 0 28px -4px rgba(0,0,0,.85),0 30px 70px rgba(0,0,0,.6)}
+.sleeve .disc{position:absolute;z-index:1;top:3%;left:28%;width:94%;aspect-ratio:1/1;border-radius:50%;object-fit:cover;box-shadow:0 0 50px rgba(255,74,18,.35);transform:rotate(-14deg);transition:left .6s cubic-bezier(.2,.8,.2,1);animation:spin 6s linear infinite;animation-play-state:paused}
+.mix-hero.on .disc{left:38%;animation-play-state:running}
+@keyframes spin{from{transform:rotate(-14deg)}to{transform:rotate(346deg)}}
+.mix-hero h3.t{font-size:clamp(1.9rem,4vw,3rem);font-weight:800;line-height:1}
+.mix-hero .tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.mix.soon{border-style:dashed;background:transparent;grid-template-columns:auto minmax(0,1fr)}
+.mix.soon .num{width:84px;height:84px;border-radius:12px;display:grid;place-items:center;border:1px dashed var(--line);font-weight:900;font-size:1.6rem;color:var(--re)}
+
+/* residents */
+.res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px}
+.resident{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,48px);align-items:center;grid-column:1/-1;background:var(--ink-2);border:1px solid var(--line);border-radius:26px;padding:clamp(18px,3vw,32px)}
+.resident .pic img{border-radius:16px;width:100%;aspect-ratio:1/1;object-fit:cover;border:1px solid rgba(255,74,18,.55)}
+.resident h3{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:800;line-height:1}
+.resident .role{margin-top:10px;font-size:.75rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--ember)}
+.resident .lede{margin-top:18px}
+.resident .cta-row{margin-top:24px}
+.res-card{border:1px dashed var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px;background:repeating-linear-gradient(135deg,var(--ink) 0 14px,#0b0f1a 14px 28px)}
+.res-card h3{font-size:1.4rem}
+.res-card p{color:var(--mute);font-size:.9rem}
+.res-card .btn{align-self:flex-start;margin-top:auto}
+.spec{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:0;border-top:1px solid var(--line)}
+.spec li{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.spec li span:first-child{color:var(--mute);letter-spacing:.12em;text-transform:uppercase;font-size:.7rem;font-weight:700;padding-top:3px}
+.spec li span:last-child{text-align:right;font-weight:600}
+.rig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);margin-top:clamp(48px,7vw,80px);align-items:start}
+
+/* voices */
+.voices{background:var(--ink-2);border-block:1px solid var(--line)}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.shots figure{margin:0;position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--ink-3)}
+.shots img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.shots figcaption{position:absolute;left:10px;bottom:10px;padding:4px 10px;border-radius:999px;background:rgba(7,10,18,.78);font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.shots .then figcaption{color:var(--ember)}
+@media (max-width:640px){.shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.shots button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;color:inherit}
+.shots img{transition:transform .5s}
+.shots button:hover img{transform:scale(1.05)}
+.shots-more{display:flex;justify-content:center;margin:-4px 0 34px}
+
+/* photo viewer (opens from the Then and now strip) */
+.lb{position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--ink);color:var(--fg);overflow:hidden}
+.lb[open]{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto}
+.lb::backdrop{background:rgba(7,10,18,.9)}
+html.lb-lock{overflow:hidden}
+.lb-head{display:flex;align-items:center;gap:12px;padding:calc(12px + env(safe-area-inset-top)) var(--gut) 12px;border-bottom:1px solid var(--line)}
+.lb-eras{display:flex;gap:6px}
+.lb-eras button{font:inherit;font-size:.66rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mute);cursor:pointer}
+.lb-eras button[aria-pressed="true"]{background:var(--re);border-color:var(--re);color:#fff}
+.lb-eras button[data-era="then"][aria-pressed="true"]{background:var(--ember);border-color:var(--ember);color:var(--ink)}
+.lb-count{margin-left:auto;font-size:.78rem;font-weight:700;letter-spacing:.12em;color:var(--mute);font-variant-numeric:tabular-nums}
+.lb-x{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--line);background:none;color:var(--fg);font-size:1.5rem;line-height:1;cursor:pointer}
+.lb-x:hover{border-color:var(--fg)}
+.lb-stage{position:relative;min-height:0}
+.lb-track{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior:contain;scrollbar-width:none}
+.lb-track::-webkit-scrollbar{display:none}
+.lb-slide{flex:0 0 100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;align-items:center;justify-content:center;padding:16px var(--gut)}
+.lb-slide figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:100%}
+.lb-slide img{width:auto;max-width:min(100%,880px);max-height:calc(100dvh - 230px);object-fit:contain;border-radius:12px;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.lb-slide figcaption{font-size:.86rem;color:var(--mute);text-align:center;max-width:60ch}
+.lb-slide figcaption b{color:var(--re);font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;margin-right:8px}
+.lb-slide.then figcaption b{color:var(--ember)}
+.lb-arrow{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:rgba(7,10,18,.7);color:var(--fg);font-size:1.4rem;cursor:pointer;display:grid;place-items:center}
+.lb-arrow:hover{border-color:var(--re);background:var(--re)}
+.lb-arrow:disabled{opacity:0;pointer-events:none}
+.lb-prev{left:var(--gut)}
+.lb-next{right:var(--gut)}
+.lb-thumbs{display:flex;gap:8px;overflow-x:auto;padding:12px var(--gut) calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);scrollbar-width:none}
+.lb-thumbs::-webkit-scrollbar{display:none}
+.lb-thumbs button{flex:none;width:72px;height:54px;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:var(--ink-3);opacity:.45;cursor:pointer;transition:opacity .2s,border-color .2s}
+.lb-thumbs button:hover{opacity:.8}
+.lb-thumbs button[aria-current="true"]{opacity:1;border-color:var(--re)}
+.lb-thumbs button.then[aria-current="true"]{border-color:var(--ember)}
+.lb-thumbs button.gap{margin-left:14px}
+.lb-thumbs img{width:100%;height:100%;object-fit:cover}
+@media (hover:none),(max-width:640px){
+  .lb-arrow{display:none}
+  .lb-slide{padding:10px 12px}
+  .lb-slide img{max-height:calc(100dvh - 200px);border-radius:8px}
+  .lb-thumbs button{width:56px;height:42px}
+}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.q{padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--ink);display:flex;flex-direction:column;gap:18px}
+.stars{color:var(--ember);letter-spacing:.2em;font-size:.9rem}
+.q p{font-size:1.05rem;font-weight:500;line-height:1.5}
+.q cite{font-style:normal;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:auto}
+
+/* venues */
+.venue{position:relative;isolation:isolate;border-radius:28px;overflow:hidden;border:1px solid var(--line);min-height:560px;display:grid;align-items:end}
+.venue::before{content:"";position:absolute;inset:0;background:url("img/decks.jpg") center/cover no-repeat;z-index:-2}
+.venue::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,10,18,.96) 0%,rgba(7,10,18,.82) 45%,rgba(7,10,18,.15) 100%)}
+.venue .in{padding:clamp(24px,5vw,60px);display:grid;gap:26px;max-width:720px}
+.venue h2 .re{display:inline}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.step{border:1px solid var(--line);background:rgba(14,19,32,.7);border-radius:14px;padding:16px}
+.step .t{font-size:1.15rem;font-weight:800;letter-spacing:-.03em}
+.step .t b{color:var(--re)}
+.step p{color:var(--mute);font-size:.82rem;margin-top:6px}
+.route{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:8px 0;align-items:center;font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.route li{display:flex;align-items:center;color:var(--mute)}
+.route li.here{color:var(--fg)}
+.route li+li::before{content:"";width:34px;height:2px;background:var(--line);margin:0 10px}
+.route li::after{content:"";width:10px;height:10px;border-radius:50%;border:2px solid var(--mute);margin-left:10px;order:2}
+.route li.here::after{background:var(--re);border-color:var(--re)}
+.venue .sc{position:absolute;right:clamp(20px,4vw,56px);top:clamp(20px,4vw,48px);font-family:var(--script);font-size:clamp(1.8rem,3.4vw,3rem);color:var(--ember);transform:rotate(-6deg);text-align:right;line-height:1.05;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+
+/* join */
+.join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
+.join h2{font-size:clamp(2.2rem,6vw,4.4rem)}
+.cycle{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:22px;font-weight:800;letter-spacing:-.02em;font-size:.95rem}
+.cycle span{padding:6px 14px;border:1px solid var(--line);border-radius:999px}
+.cycle span.hot{background:var(--re);border-color:var(--re)}
+form{display:grid;gap:14px;background:var(--ink-2);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,34px)}
+label{font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+input[type=email],input[type=text]{width:100%;margin-top:8px;background:var(--ink);border:1px solid var(--line);color:var(--fg);border-radius:12px;padding:15px 16px;font:inherit;font-size:1rem}
+input::placeholder{color:#5f6577}
+input:focus{outline:none;border-color:var(--re)}
+.hint{font-size:.78rem;color:var(--mute)}
+.ok{display:none;color:var(--ember);font-weight:700}
+form.sent .ok{display:block}
+#signup.sent .fields{display:none}
+#signup .fields{display:grid;gap:14px}
+.ml-soon{display:none}
+#signup.off .fields{display:none}
+form.off .ml-soon{display:grid;gap:10px}
+.ml-soon strong{font-size:1.25rem;line-height:1.25}
+.ml-soon p{color:var(--mute)}
+.err{display:none;color:var(--re);font-size:.85rem;font-weight:600}
+form.failed .err{display:block}
+form.busy button[type=submit]{opacity:.6;pointer-events:none}
+.social{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:6px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.social a{color:var(--mute);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px;transition:color .2s,border-color .2s}
+.social a:hover{color:var(--fg);border-color:var(--re)}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding-block:48px 56px;background:var(--ink)}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
+footer .logo{font-size:2.2rem}
+footer p{color:var(--mute);font-size:.85rem;max-width:40ch;margin-top:12px}
+footer .cols{display:flex;gap:48px;flex-wrap:wrap}
+footer h4{margin:0 0 12px;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--re)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.88rem}
+footer ul a{text-decoration:none;color:var(--mute)}
+footer ul a:hover{color:var(--fg)}
+footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:.74rem;color:#6a7084;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+@media (max-width:920px){
+  .nav{position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--ink);border-bottom:1px solid var(--line);padding:8px var(--gut) 20px;display:none}
+  .nav.open{display:flex}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--line);font-size:.8rem}
+  .nav .btn{margin-top:16px;justify-content:center;border-bottom:2px solid var(--re)}
+  .burger{display:block}
+  .hero::before{inset:0 0 0 0;background-position:62% 30%}
+  .hero::after{background:linear-gradient(180deg,rgba(7,10,18,.55) 0%,rgba(7,10,18,.82) 55%,var(--ink) 100%)}
+  .script-tag{display:none}
+  .feature,.join,.resident,.rig,.mix-hero{grid-template-columns:minmax(0,1fr)}
+  .feature .pic{max-width:380px}
+  .resident .pic{max-width:460px}
+  .venue::after{background:linear-gradient(180deg,rgba(7,10,18,.35) 0%,rgba(7,10,18,.92) 60%)}
+  .venue .sc{display:none}
+}
+.hero .wrap{grid-template-columns:minmax(0,1fr)}
+@media (max-width:560px){
+  .wordmark{font-size:11.2vw}
+  .cta-row .btn{padding:13px 20px;letter-spacing:.08em}
+  .hero .kick{letter-spacing:.16em;gap:6px 14px}
+  .hero .kick span+span::before{margin-right:14px}
+  .next{grid-template-columns:minmax(0,1fr)}
+  .next img{width:100%;max-width:220px}
+  .spec li{flex-direction:column;gap:4px}
+  .spec li span:last-child{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .band .track,.sleeve .disc{animation:none}
+  *{transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="REimagined Events home"><b>RE</b>imagined<small>EVENTS</small></a>
+    <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#events">Events</a>
+      <a href="#mixes">Mixes</a>
+      <a href="#residents">Residents</a>
+      <a href="#venues">Venues</a>
+      <a href="#join">Community</a>
+      <a class="btn sm" href="#events">Book a table</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<div class="hero">
+  <div class="script-tag" aria-hidden="true">Good music,<br>brighter days.</div>
+  <div class="wrap">
+    <div>
+      <div class="kick"><span>House</span><span>Disco</span><span>Balearic</span><span>REworks</span></div>
+      <div class="lockup">
+        <h1 class="wordmark" aria-label="REimagined Events"><b>RE</b>imagined</h1>
+        <p class="events-line" aria-hidden="true">EVENTS</p>
+      </div>
+      <div class="swap" aria-hidden="true"><span class="re">RE</span><span class="w" id="word">connect</span></div>
+      <p class="swap-note" id="wordnote" aria-hidden="true">Community and shared music.</p>
+      <p class="promise">The records that shaped a generation. Reworked for today's dancefloor.</p>
+      <div class="cta-row">
+        <a class="btn" href="#events">See what's on</a>
+        <a class="btn ghost" href="#mixes">Hear the mixes</a>
+      </div>
+    </div>
+
+    <!-- Filled in from the events Sheet (see the EVENTS script near the bottom) -->
+    <aside class="next" id="next" aria-label="Next event" hidden>
+      <img id="next-img" src="" alt="">
+      <div>
+        <div class="lab" id="next-lab">Next up</div>
+        <h3 id="next-title"></h3>
+        <div class="meta" id="next-meta"></div>
+        <div class="count" id="count" role="timer" aria-live="off">
+          <div><strong data-u="d">00</strong><span>Days</span></div>
+          <div><strong data-u="h">00</strong><span>Hours</span></div>
+          <div><strong data-u="m">00</strong><span>Mins</span></div>
+          <div><strong data-u="s">00</strong><span>Secs</span></div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div class="band" aria-hidden="true">
+  <div class="track">
+    <span>The Sound</span><span>The Events</span><span>The Community</span><span>House</span><span>Disco</span><span>Balearic</span><span>REworks</span>
+    <span>The Sound</span><span>The Events</span><span>The Community</span><span>House</span><span>Disco</span><span>Balearic</span><span>REworks</span>
+  </div>
+</div>
+
+<!-- EVENTS -->
+<section id="events">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">The programme</p>
+        <h2>Fewer, stronger<br>events.</h2>
+      </div>
+      <p class="lede">Each night is built to be worth waiting for. Proper sound, proper lighting, a running order and a reason to dress up. Fleet is home. Warwick and Leamington are next.</p>
+    </div>
+
+    <!-- Events are built from the Google Sheet by the EVENTS script near the bottom -->
+    <p class="ev-msg" id="ev-msg" hidden></p>
+    <noscript><p class="ev-msg">Turn on JavaScript to see upcoming dates, or follow REimagined Events on Facebook.</p></noscript>
+    <div id="ev-feature"></div>
+
+    <div class="cards" id="ev-cards">
+      <!-- Placeholder until a date and venue are confirmed. When they are, add the event to the Sheet and delete this card. -->
+      <article class="card soon">
+        <div class="bd">
+          <span class="date">Coming soon</span>
+          <div class="big">Warwick &amp; Leamington</div>
+          <p class="where">Venue and date to be announced.</p>
+          <div class="foot"><span class="chip">New town</span><a class="btn sm ghost" href="#join">Be first to know</a></div>
+        </div>
+      </article>
+      <article class="card pitch">
+        <div class="bd">
+          <span class="date">For venues</span>
+          <h3>Want REimagined at yours?</h3>
+          <p class="where" style="color:#fff">Same sound, your room. Tell us about it.</p>
+          <a class="btn sm" href="mailto:hello@reimaginedevents.co.uk?subject=Venue%20enquiry">Pitch your venue</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<div class="proof">
+  <div class="wrap grid">
+    <div><div class="n">25<small>+</small></div><p>Years of resident experience behind the decks. Classic house, disco and Balearic, played first hand.</p></div>
+    <div><div class="n">4000<small>W</small></div><p>Two 2000W full-range speakers plus a dedicated subwoofer, at every event.</p></div>
+    <div><div class="n">5<small>/5</small></div><p>Rated by the people who have booked and danced. Eight reviews on Bark.</p></div>
+  </div>
+</div>
+
+<!-- RE LANGUAGE -->
+<section id="language">
+  <div class="wrap">
+    <p class="eyebrow">The language</p>
+    <p class="lang-quote">Everything builds with a <em>RE</em>. Great music doesn't belong to one generation.</p>
+    <div class="words">
+      <div class="word"><div class="t"><b>RE</b>connect</div><p>Community and shared music, all year round.</p></div>
+      <div class="word"><div class="t"><b>RE</b>discover</div><p>Hidden gems and overlooked classics.</p></div>
+      <div class="word"><div class="t"><b>RE</b>member</div><p>Nostalgia for those who were there. Discovery for those who weren't.</p></div>
+      <div class="word"><div class="t"><b>RE</b>live</div><p>Defining musical moments, live on the night.</p></div>
+      <div class="word"><div class="t"><b>RE</b>wind</div><p>Journeys through house and club culture.</p></div>
+      <div class="word"><div class="t"><b>RE</b>lease</div><p>New and upfront music, side by side with the classics.</p></div>
+      <div class="word"><div class="t"><b>RE</b>works</div><p>Familiar favourites, edited and reworked. Never a retro playlist.</p></div>
+      <div class="word"><div class="t"><b>RE</b>sident</div><p>The resident DJ series, with carefully chosen guests.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MIXES -->
+<section class="mixes" id="mixes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">REmixes</p>
+        <h2>The party doesn't<br>stop at close.</h2>
+      </div>
+      <p class="lede">The REimagined mix series. Resident mixes and live sets from the events, starting with Chapter 1.</p>
+    </div>
+
+    <div class="mix-hero" id="ch1">
+      <div class="sleeve">
+        <img class="disc" src="img/sheps-disc.jpg" alt="" loading="lazy">
+        <img class="cover" src="img/mix-chapter-1.jpg" alt="REimagined Chapter 1 mix artwork, DJ Sheps, house, disco, Balearic and reworks" loading="lazy">
+      </div>
+      <div>
+        <p class="eyebrow">The first REimagined mix</p>
+        <h3 class="t"><span class="re">RE</span>imagined<br>Chapter 1</h3>
+        <div class="tags"><span class="chip">Mixed by DJ Sheps</span><span class="chip">House</span><span class="chip">Disco</span><span class="chip">Balearic</span><span class="chip">REworks</span></div>
+        <p class="lede">The opening chapter of the REimagined mix series, out now. The sound of the nights, recorded for the days in between.</p>
+        <iframe class="sc-embed" id="ch1-player" title="REimagined Chapter 1 by DJ Sheps on SoundCloud" loading="lazy" allow="autoplay"
+          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/reimaginedevents/reimagined-chapter-1&amp;color=%23ff4a12&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=false"></iframe>
+      </div>
+    </div>
+
+    <!-- Built from the Mixes tab of the Sheet (see the MIXES script near the bottom) -->
+    <div class="mix-more" id="mix-more" hidden>
+      <p class="eyebrow">More mixes</p>
+      <div class="mix-list" id="mix-list"></div>
+    </div>
+
+    <div class="mix soon" style="margin-top:22px">
+      <div class="num">02</div>
+      <div>
+        <h3>Chapter 2</h3>
+        <div class="sub">Next in the series. Join REmember to hear it first.</div>
+      </div>
+    </div>
+
+    <div class="links">
+      <a class="btn ghost sm" href="https://soundcloud.com/reimaginedevents" target="_blank" rel="noopener">Follow on SoundCloud</a>
+    </div>
+  </div>
+</section>
+
+<!-- RESIDENTS -->
+<section id="residents">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Resident DJs</p>
+        <h2>The <span class="re">RE</span>sidents.</h2>
+      </div>
+      <p class="lede">The DJs behind every REimagined night.</p>
+    </div>
+
+    <div class="res-grid">
+      <article class="resident">
+        <div class="pic"><img src="img/sheps-brand.jpg" alt="DJ Sheps artwork for REimagined Events: house, disco, Balearic, reworks" loading="lazy"></div>
+        <div>
+          <h3>DJ Sheps</h3>
+          <p class="role">Founder &amp; resident DJ &middot; 25 years on the decks</p>
+          <p class="lede">REimagined started with DJ Sheps: classic house, disco and Balearic, played by someone who was there the first time. Every REimagined night carries that sound, with familiar records reworked as REmixes and REedits and a crowd read from the first track to the last.</p>
+          <div class="tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px"><span class="chip">House</span><span class="chip">Disco</span><span class="chip">Balearic</span><span class="chip">REworks</span></div>
+          <div class="cta-row"><a class="btn" href="#ch1">Hear Chapter 1</a></div>
+        </div>
+      </article>
+      <article class="res-card">
+        <span class="date">DJs</span>
+        <h3>Play for REimagined.</h3>
+        <p>House, disco and Balearic selectors who know the originals. Send us a mix.</p>
+        <a class="btn sm ghost" href="mailto:hello@reimaginedevents.co.uk?subject=DJ%20mix">Get in touch</a>
+      </article>
+    </div>
+
+    <div class="rig">
+      <div>
+        <p class="eyebrow">The production</p>
+        <h2>Every night,<br>the full rig.</h2>
+      </div>
+      <ul class="spec" style="margin-top:0">
+        <li><span>Sound</span><span>2 &times; Alto TS315 15-inch, 2000W</span></li>
+        <li><span>Low end</span><span>Dedicated subwoofer</span></li>
+        <li><span>Visuals</span><span>Lighting rig, lasers, controlled smoke</span></li>
+        <li><span>Booth</span><span>DJ booth, backdrops and event dressing</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- VOICES -->
+<section class="voices">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">What people say</p>
+        <h2>Then and now.</h2>
+      </div>
+      <p class="lede">The same passion since the early Soundcheck Sheps days, with bigger rooms and better sound. Rated 5/5 across eight reviews on Bark.</p>
+    </div>
+    <!-- Photos from James (WhatsApp, about 640px wide; these are the only sizes he has, and all are cleared to use).
+         Tapping a photo opens the viewer at that photo. The full list is GALLERY in the script near the bottom;
+         data-i is each photo's place in that list. Files are in img/gallery/. -->
+    <div class="shots">
+      <figure class="then"><button type="button" data-i="0" aria-label="Open photo: early 2000s dancefloor"><img src="img/gallery/then-crowd.jpg" alt="A packed club dancefloor in the early 2000s, hands in the air" loading="lazy"></button><figcaption>Then</figcaption></figure>
+      <figure class="then"><button type="button" data-i="1" aria-label="Open photo: at the decks in 2004"><img src="img/gallery/then-decks.jpg" alt="A DJ at the decks behind a hand-painted club banner in 2004" loading="lazy"></button><figcaption>Then</figcaption></figure>
+      <figure class="then"><button type="button" data-i="2" aria-label="Open photo: early 2000s front row"><img src="img/gallery/then-frontrow.jpg" alt="The front row of an early 2000s club crowd, cheering at the camera" loading="lazy"></button><figcaption>Then</figcaption></figure>
+      <figure><button type="button" data-i="8" aria-label="Open photo: hands up in a bar"><img src="img/gallery/now-bar.jpg" alt="A crowd with their hands up in a bar at a recent event" loading="lazy"></button><figcaption>Now</figcaption></figure>
+      <figure><button type="button" data-i="9" aria-label="Open photo: the starlit marquee"><img src="img/gallery/now-marquee.jpg" alt="A full dancefloor under a starlit marquee ceiling, seen from the DJ booth" loading="lazy"></button><figcaption>Now</figcaption></figure>
+      <figure><button type="button" data-i="10" aria-label="Open photo: terrace set"><img src="img/gallery/now-garden.jpg" alt="DJ Sheps in headphones with a friend at an outdoor terrace set" loading="lazy"></button><figcaption>Now</figcaption></figure>
+    </div>
+    <div class="shots-more"><button type="button" class="btn ghost sm" data-i="0" id="shots-all">See all photos</button></div>
+
+    <dialog class="lb" id="lb" aria-label="Photos, then and now">
+      <div class="lb-head">
+        <div class="lb-eras" role="group" aria-label="Jump to">
+          <button type="button" data-era="then" aria-pressed="false">Then</button>
+          <button type="button" data-era="now" aria-pressed="false">Now</button>
+        </div>
+        <div class="lb-count" id="lb-count" aria-live="polite"></div>
+        <button type="button" class="lb-x" id="lb-x" aria-label="Close photos" autofocus>&times;</button>
+      </div>
+      <div class="lb-stage">
+        <div class="lb-track" id="lb-track" tabindex="-1"></div>
+        <button type="button" class="lb-arrow lb-prev" id="lb-prev" aria-label="Previous photo">&larr;</button>
+        <button type="button" class="lb-arrow lb-next" id="lb-next" aria-label="Next photo">&rarr;</button>
+      </div>
+      <div class="lb-thumbs" id="lb-thumbs"></div>
+    </dialog>
+    <div class="quotes">
+      <figure class="q" style="margin:0">
+        <div class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>&ldquo;James has amazing taste in music and can read a crowd perfectly. The dance floor was full all night!&rdquo;</p>
+        <cite>Sarah T. &middot; Bark</cite>
+      </figure>
+      <figure class="q" style="margin:0">
+        <div class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>&ldquo;Great mixing skills and professional set up. Would highly recommend.&rdquo;</p>
+        <cite>Mark R. &middot; Bark</cite>
+      </figure>
+      <figure class="q" style="margin:0">
+        <div class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>&ldquo;James &lsquo;blew the roof off&rsquo; our party. He TOTALLY NAILED IT!&rdquo;</p>
+        <cite>Paul V. &middot; 50th birthday, 2019 &middot; <a href="https://www.addtoevent.co.uk/soundcheck-sheps" target="_blank" rel="noopener">Read the full review</a></cite>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- VENUES -->
+<section id="venues">
+  <div class="wrap">
+    <div class="venue">
+      <div class="sc" aria-hidden="true">More than<br>events.</div>
+      <div class="in">
+        <div>
+          <p class="eyebrow">For venues</p>
+          <h2>Let's <span class="re">RE</span>imagine<br>your venue.</h2>
+        </div>
+        <p class="lede" style="color:#d4d7e0">Destination events that bring people in on a quiet night. Longer dwell times, more food and drink, and a reason to come back. You run the venue. We build the event around it.</p>
+        <p class="lede" style="color:#d4d7e0">Fleet and The Oat Sheaf are home. Warwick and Leamington are the next local step. After that, partner-led nights in the South West and the North.</p>
+        <div class="steps">
+          <div class="step"><div class="t"><b>RE</b>connect</div><p>Tell us about your space and your crowd.</p></div>
+          <div class="step"><div class="t"><b>RE</b>create</div><p>We shape the night and plan the campaign.</p></div>
+          <div class="step"><div class="t"><b>RE</b>launch</div><p>Doors open. Sound, lights and booth arrive ready.</p></div>
+        </div>
+        <ol class="route" aria-label="Where REimagined is heading">
+          <li class="here">Fleet</li>
+          <li>Warwick &amp; Leamington</li>
+          <li>South West</li>
+          <li>North</li>
+        </ol>
+        <div class="cta-row" style="margin-top:6px"><a class="btn" href="mailto:hello@reimaginedevents.co.uk?subject=Venue%20enquiry">Pitch your venue</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN -->
+<section id="join" style="padding-top:0">
+  <div class="wrap join">
+    <div>
+      <p class="eyebrow">Always on</p>
+      <h2>The event ends.<br><span class="re">RE</span>imagined continues.</h2>
+      <div class="cycle" aria-hidden="true">
+        <span>REveal</span><span>REconnect</span><span class="hot">EVENT</span><span>RElive</span><span>REmix</span>
+      </div>
+    </div>
+    <!-- Starts "off" (coming-soon note). The script switches it on when MAILERLITE_FORM_URL is filled in. -->
+    <form id="signup" class="off" novalidate>
+      <div class="ml-soon">
+        <strong>REmember opens soon.</strong>
+        <p>Our mailing list is nearly ready. Until then, join the Facebook group below for NYE news and first word on new dates.</p>
+      </div>
+      <div class="fields">
+        <div>
+          <label for="em">Email address</label>
+          <input id="em" type="email" placeholder="you@example.com" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="pc">Postcode (so we tell you what's near)</label>
+          <input id="pc" type="text" placeholder="GU51" autocomplete="postal-code">
+        </div>
+        <button class="btn" type="submit">Join REmember</button>
+        <p class="hint">Event news, early access to tickets and table requests, private mix drops, guest-list windows and first access to future events. No spam. Unsubscribe any time. See our <a href="privacy.html">privacy notice</a>.</p>
+      </div>
+      <p class="err" role="alert">Sorry, that didn't go through. Please try again in a minute.</p>
+      <p class="ok" role="status">Nearly there. Check your inbox and tap the link to confirm you're in REmember.</p>
+      <div class="social">
+        <a href="https://www.facebook.com/REimaginedevents" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.facebook.com/groups/2273251550140163" target="_blank" rel="noopener">Facebook group</a>
+        <a href="https://soundcloud.com/reimaginedevents" target="_blank" rel="noopener">SoundCloud</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <div class="logo"><b>RE</b>imagined<small>EVENTS</small></div>
+        <p>House. Disco. Balearic. REimagined. The Sound, the Events and the Community.</p>
+      </div>
+      <div class="cols">
+        <div><h4>Explore</h4><ul><li><a href="#events">Events</a></li><li><a href="#mixes">Mixes</a></li><li><a href="#residents">Resident DJs</a></li><li><a href="#venues">Venues</a></li></ul></div>
+        <div><h4>Follow</h4><ul><li><a href="https://www.facebook.com/REimaginedevents" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.facebook.com/groups/2273251550140163" target="_blank" rel="noopener">Facebook group</a></li><li><a href="https://soundcloud.com/reimaginedevents" target="_blank" rel="noopener">SoundCloud</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li><a href="mailto:hello@reimaginedevents.co.uk">hello@reimaginedevents.co.uk</a></li><li><a href="privacy.html">Privacy notice</a></li></ul></div>
+      </div>
+    </div>
+    <div class="fine"><span>&copy; 2026 REIMAGINED EVENTS LIMITED. Registered in England and Wales, company number 17475320.</span><span>The Sound &middot; The Events &middot; The Community</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* mobile nav */
+  var burger=document.querySelector('.burger'),nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);
+  });
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false')}});
+
+  /* rotating RE word */
+  var words=[
+    ['connect','Community and shared music.'],
+    ['discover','Hidden gems and overlooked classics.'],
+    ['member','Nostalgia for those who were there.'],
+    ['live','Defining musical moments, on the night.'],
+    ['wind','Journeys through house and club culture.'],
+    ['lease','New and upfront music.'],
+    ['works','Familiar favourites, reworked.'],
+    ['sident','The resident DJ series.']
+  ];
+  var w=document.getElementById('word'),note=document.getElementById('wordnote'),i=0;
+  if(!reduce){
+    setInterval(function(){
+      w.classList.add('out');
+      setTimeout(function(){
+        i=(i+1)%words.length;
+        w.textContent=words[i][0];note.textContent=words[i][1];
+        w.classList.remove('out');w.classList.add('in');
+        requestAnimationFrame(function(){requestAnimationFrame(function(){w.classList.remove('in')})});
+      },350);
+    },2600);
+  }
+
+  function pad(n){return String(n).padStart(2,'0')}
+
+  /* ================= EVENTS (from the Google Sheet) =================
+     Paste the Sheet's "Publish to web" CSV link between the quotes.
+     Left blank, the site uses events-sample.csv (dummy data).
+     Sheet columns (header row, any order, case doesn't matter):
+       Show | Title | Date | Start | End | Venue | Town | Type |
+       Description | Lineup | Poster | Button text | Button link
+     - Date: 31/10/2027 or 2027-10-31. Start/End: 18:00, 6pm, 6.30pm, "late".
+     - Show: put "no" to hide a row. Past events hide themselves.
+     - Poster: a Google Drive share link, any image URL, or img/file.jpg.
+     - Button link: web link, email address or phone number.
+       Blank = "Remind me" button that scrolls to the mailing list. */
+  var SHEET_CSV_URL='https://docs.google.com/spreadsheets/d/e/2PACX-1vSfJHyNSPgrtesX3Ute77rDsdVxnLXsS9sT9ZlCDtlz9zorH5Y-r7pHX-LHBLUMiGPLgbrBPqyA5G_D/pub?gid=92912982&single=true&output=csv';
+
+  var DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+
+  function parseCSV(t){
+    t=t.replace(/^﻿/,'');
+    var rows=[],row=[],f='',q=false;
+    for(var i=0;i<t.length;i++){
+      var c=t[i];
+      if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+      else if(c==='"')q=true;
+      else if(c===','){row.push(f);f=''}
+      else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;row.push(f);rows.push(row);row=[];f=''}
+      else f+=c;
+    }
+    if(f!==''||row.length){row.push(f);rows.push(row)}
+    return rows;
+  }
+  var ALIAS={show:'show',visible:'show',title:'title',event:'title',eventname:'title',name:'title',date:'date',
+    start:'start',starttime:'start',from:'start',end:'end',endtime:'end',until:'end',venue:'venue',town:'town',
+    type:'type',tag:'type',description:'desc',desc:'desc',lineup:'lineup',poster:'poster',posterimage:'poster',
+    image:'poster',buttontext:'btn',button:'btn',buttonlink:'link',bookinglink:'link',link:'link'};
+  function parseDate(s){
+    s=(s||'').trim();var m;
+    if((m=s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/)))return [+m[1],+m[2],+m[3]];
+    if((m=s.match(/^(\d{1,2})[\/.\-](\d{1,2})[\/.\-](\d{2,4})/))){var y=+m[3];return [y<100?2000+y:y,+m[2],+m[1]]}
+    var d=new Date(s);return isNaN(d)?null:[d.getFullYear(),d.getMonth()+1,d.getDate()];
+  }
+  function parseTime(s){
+    s=(s||'').trim().toLowerCase();
+    if(s==='midnight')return [24,0];if(s==='noon'||s==='midday')return [12,0];
+    var m=s.match(/^(\d{1,2})(?:[:.](\d{2}))?(?::\d{2})?\s*(am|pm)?$/);if(!m)return null;
+    var h=+m[1],mi=+(m[2]||0);
+    if(m[3]==='pm'&&h<12)h+=12;if(m[3]==='am'&&h===12)h=0;
+    return h>24||mi>59?null:[h,mi];
+  }
+  function fmtTime(d){
+    var h=d.getHours(),m=d.getMinutes();
+    if(h===0&&m===0)return 'midnight';
+    return (h%12||12)+(m?'.'+pad(m):'')+(h<12?'am':'pm');
+  }
+  function posterURL(u){
+    u=(u||'').trim();if(!u)return '';
+    var m=u.match(/drive\.google\.com\/(?:file\/d\/|.*[?&]id=)([\w-]{10,})/);
+    return m?'https://drive.google.com/thumbnail?id='+m[1]+'&sz=w1200':u;
+  }
+  function linkURL(u){
+    u=(u||'').trim();if(!u)return '';
+    if(/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(u))return 'mailto:'+u;
+    if(/^\+?[\d\s()-]{7,}$/.test(u))return 'tel:'+u.replace(/[^\d+]/g,'');
+    if(/^www\./i.test(u))return 'https://'+u;
+    return u;
+  }
+  function toEvent(r){
+    if(/^(no|n|false|hide|hidden|0)$/i.test((r.show||'').trim()))return null;
+    var dt=parseDate(r.date),title=(r.title||'').trim();
+    if(!dt||!title)return null;
+    var st=parseTime(r.start),en=parseTime(r.end),endRaw=(r.end||'').trim();
+    var start=new Date(dt[0],dt[1]-1,dt[2],st?st[0]:0,st?st[1]:0);
+    var end=null;
+    if(st&&en){end=new Date(dt[0],dt[1]-1,dt[2],en[0],en[1]);if(end<=start)end.setDate(end.getDate()+1)}
+    var hideAfter=end||new Date(dt[0],dt[1]-1,dt[2]+1,3,0); /* "till late" / no end: hide at 3am next day */
+    var times='';
+    if(st){
+      times=fmtTime(start);
+      if(end)times+=' to '+fmtTime(end);
+      else if(/late/i.test(endRaw))times+=' till late';
+      else if(endRaw)times+=' to '+endRaw;
+    }
+    return {title:title,start:start,hideAfter:hideAfter,timed:!!st,times:times,
+      venue:(r.venue||'').trim(),town:(r.town||'').trim(),type:(r.type||'').trim(),
+      desc:(r.desc||'').trim(),lineup:(r.lineup||'').trim(),poster:posterURL(r.poster),
+      btn:(r.btn||'').trim(),link:linkURL(r.link)};
+  }
+  function longDate(d){return DAYS[d.getDay()]+' '+d.getDate()+' '+MONTHS[d.getMonth()]+' '+d.getFullYear()}
+  function shortDate(d){return DAYS[d.getDay()].slice(0,3)+' '+d.getDate()+' '+MONTHS[d.getMonth()].slice(0,3)+' '+d.getFullYear()}
+  function place(e){return [e.venue,e.town].filter(Boolean).join(', ')}
+  function el(tag,cls,text){var n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n}
+  function reTitle(n,t){ /* colour a leading "RE" like the brand mark */
+    if(/^RE[a-z]/.test(t)){var s=el('span','re','RE');n.appendChild(s);n.appendChild(document.createTextNode(t.slice(2)))}
+    else n.textContent=t;return n;
+  }
+  function button(e,cls){
+    var a=el('a',cls);
+    if(e.link){a.href=e.link;a.textContent=e.btn||'Book a table';
+      if(/^https?:/i.test(e.link)){a.target='_blank';a.rel='noopener'}}
+    else{a.href='#join';a.textContent=e.btn||'Remind me';a.className+=' ghost'}
+    return a;
+  }
+  function img(e){var i=el('img');i.src=e.poster;i.alt=e.title+' poster';i.loading='lazy';return i}
+
+  function renderFeature(e){
+    var a=el('article','feature'+(e.poster?'':' nopic'));
+    if(e.poster){var p=el('div','pic');var i=img(e);i.loading='eager';p.appendChild(i);a.appendChild(p)}
+    var b=el('div');
+    var tag=[e.type,e.town].filter(Boolean).join(' · ');if(tag)b.appendChild(el('span','tag',tag));
+    b.appendChild(reTitle(el('h3'),e.title));
+    b.appendChild(el('p','when',longDate(e.start)+(e.times?' · '+e.times:'')));
+    var d=[e.desc,place(e)?place(e)+'.':''].filter(Boolean).join(' ');
+    if(d)b.appendChild(el('p','d',d));
+    if(e.lineup)b.appendChild(el('p','d',e.lineup));
+    b.appendChild(button(e,'btn'));
+    a.appendChild(b);return a;
+  }
+  function renderCard(e){
+    var a=el('article','card'+(e.poster?'':' soon'));
+    if(e.poster){var p=el('div','ph');p.appendChild(img(e));a.appendChild(p)}
+    var b=el('div','bd');
+    b.appendChild(el('span','date',shortDate(e.start)));
+    b.appendChild(reTitle(el(e.poster?'h3':'div',e.poster?'':'big'),e.title));
+    var w=[place(e),e.times].filter(Boolean).join(' · ');if(w)b.appendChild(el('p','where',w));
+    if(e.desc)b.appendChild(el('p','where',e.desc));
+    if(e.lineup)b.appendChild(el('p','where',e.lineup));
+    var f=el('div','foot');f.appendChild(e.type?el('span','chip',e.type):el('span'));
+    f.appendChild(button(e,'btn sm'));b.appendChild(f);
+    a.appendChild(b);return a;
+  }
+
+  var cells={},cdTimer=null;
+  document.querySelectorAll('#count [data-u]').forEach(function(e){cells[e.dataset.u]=e});
+  function renderNext(e){
+    var box=document.getElementById('next'),im=document.getElementById('next-img');
+    if(e.poster){im.src=e.poster;im.alt=e.title+' poster';box.classList.remove('noimg')}
+    else box.classList.add('noimg');
+    document.getElementById('next-title').textContent=e.title;
+    document.getElementById('next-meta').textContent=[longDate(e.start),e.times,e.town].filter(Boolean).join(' · ');
+    var lab=document.getElementById('next-lab');
+    function tick(){
+      var d=e.start-Date.now();
+      if(d<=0){lab.textContent='On now';box.classList.add('live');clearInterval(cdTimer);return}
+      var s=Math.floor(d/1000);
+      cells.d.textContent=pad(Math.floor(s/86400));
+      cells.h.textContent=pad(Math.floor(s%86400/3600));
+      cells.m.textContent=pad(Math.floor(s%3600/60));
+      cells.s.textContent=pad(s%60);
+    }
+    tick();cdTimer=setInterval(tick,1000);
+    box.hidden=false;
+  }
+  function showEvents(list){
+    var now=Date.now();
+    list=list.filter(function(e){return e.hideAfter>now}).sort(function(a,b){return a.start-b.start});
+    var msg=document.getElementById('ev-msg');
+    if(!list.length){
+      msg.textContent='New dates are on their way. Join the list below and you’ll hear first.';
+      msg.hidden=false;return;
+    }
+    renderNext(list[0]);
+    document.getElementById('ev-feature').appendChild(renderFeature(list[0]));
+    var cards=document.getElementById('ev-cards'),pitch=cards.querySelector('.pitch');
+    list.slice(1).forEach(function(e){cards.insertBefore(renderCard(e),pitch)});
+  }
+  function eventsFailed(){
+    var msg=document.getElementById('ev-msg');
+    msg.textContent='We couldn’t load the dates just now. Follow REimagined Events on Facebook for what’s on.';
+    msg.hidden=false;
+  }
+  var src=SHEET_CSV_URL||'events-sample.csv';
+  fetch(src+(src.indexOf('?')<0?'?':'&')+'t='+Math.floor(Date.now()/60000),{cache:'no-store'})
+    .then(function(r){if(!r.ok)throw r.status;return r.text()})
+    .then(function(t){
+      var rows=parseCSV(t).filter(function(r){return r.some(function(c){return c.trim()})});
+      if(rows.length<1)throw 'empty';
+      var keys=rows[0].map(function(h){return ALIAS[h.toLowerCase().replace(/[^a-z]/g,'')]||null});
+      if(keys.indexOf('title')<0||keys.indexOf('date')<0)throw 'no Title/Date columns';
+      var list=rows.slice(1).map(function(r){
+        var o={};keys.forEach(function(k,i){if(k)o[k]=r[i]||''});return toEvent(o);
+      }).filter(Boolean);
+      showEvents(list);
+    })
+    .catch(function(err){console.warn('Events could not load:',err);eventsFailed()});
+
+  /* ================= MIXES (from the Mixes tab of the same Sheet) =================
+     Paste the Mixes tab's "Publish to web" CSV link between the quotes.
+     Left blank, the site uses mixes-sample.csv.
+     Columns: Show | Title | Link | Description
+     - Link: the full SoundCloud track link (soundcloud.com/reimaginedevents/...).
+       SoundCloud links get a player; any other link gets a "Listen" button.
+     - Chapter 1 is fixed at the top of the section, so leave it out of the Sheet. */
+  var MIXES_CSV_URL='https://docs.google.com/spreadsheets/d/e/2PACX-1vSfJHyNSPgrtesX3Ute77rDsdVxnLXsS9sT9ZlCDtlz9zorH5Y-r7pHX-LHBLUMiGPLgbrBPqyA5G_D/pub?gid=1494856792&single=true&output=csv';
+
+  var MIX_ALIAS={show:'show',visible:'show',title:'title',name:'title',mix:'title',link:'link',url:'link',
+    soundcloud:'link',description:'desc',desc:'desc',notes:'desc'};
+  function scEmbed(u,title){
+    var f=document.createElement('iframe');
+    f.className='sc-embed';f.loading='lazy';f.title=title+' on SoundCloud';f.allow='autoplay';
+    f.src='https://w.soundcloud.com/player/?url='+encodeURIComponent(u.split('?')[0])+
+      '&color=%23ff4a12&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false';
+    return f;
+  }
+  function renderMix(m){
+    var a=el('article','mix track'),b=el('div');
+    b.appendChild(reTitle(el('h3'),m.title));
+    if(m.desc)b.appendChild(el('div','sub',m.desc));
+    if(/^https?:\/\/(www\.|m\.)?soundcloud\.com\//i.test(m.link))b.appendChild(scEmbed(m.link,m.title));
+    else if(m.link){var l=el('a','btn sm ghost','Listen');l.href=m.link;l.target='_blank';l.rel='noopener';l.style.marginTop='12px';b.appendChild(l)}
+    a.appendChild(b);return a;
+  }
+  var mixSrc=MIXES_CSV_URL||'mixes-sample.csv';
+  fetch(mixSrc+(mixSrc.indexOf('?')<0?'?':'&')+'t='+Math.floor(Date.now()/60000),{cache:'no-store'})
+    .then(function(r){if(!r.ok)throw r.status;return r.text()})
+    .then(function(t){
+      var rows=parseCSV(t).filter(function(r){return r.some(function(c){return c.trim()})});
+      if(rows.length<2)return;
+      var keys=rows[0].map(function(h){return MIX_ALIAS[h.toLowerCase().replace(/[^a-z]/g,'')]||null});
+      var list=rows.slice(1).map(function(r){var o={};keys.forEach(function(k,i){if(k)o[k]=(r[i]||'').trim()});return o})
+        .filter(function(m){return m.title&&!/^(no|n|false|hide|hidden|0)$/i.test(m.show||'')});
+      if(!list.length)return;
+      var box=document.getElementById('mix-list');
+      list.forEach(function(m){box.appendChild(renderMix(m))});
+      document.getElementById('mix-more').hidden=false;
+    })
+    .catch(function(err){console.warn('Mixes could not load:',err)});
+
+  /* spin the Chapter 1 record while the SoundCloud player is playing */
+  if(!reduce){
+    var sc=document.createElement('script');
+    sc.src='https://w.soundcloud.com/player/api.js';
+    sc.onload=function(){
+      if(!window.SC||!SC.Widget)return;
+      var wgt=SC.Widget(document.getElementById('ch1-player')),hero=document.getElementById('ch1');
+      wgt.bind(SC.Widget.Events.PLAY,function(){hero.classList.add('on')});
+      wgt.bind(SC.Widget.Events.PAUSE,function(){hero.classList.remove('on')});
+      wgt.bind(SC.Widget.Events.FINISH,function(){hero.classList.remove('on')});
+    };
+    document.body.appendChild(sc);
+  }
+
+  /* ================= PHOTO VIEWER =================
+     Then first, then Now. To add a photo: put it in img/gallery/ and add a line here.
+     If you reorder, update the data-i numbers on the six homepage photos. */
+  var GALLERY=[
+    ['then','then-crowd','A packed club dancefloor in the early 2000s, hands in the air'],
+    ['then','then-decks','A DJ at the decks behind a hand-painted club banner in 2004'],
+    ['then','then-frontrow','The front row of an early 2000s club crowd, cheering at the camera'],
+    ['then','then-hands','A club crowd with their hands in the air under a painted banner'],
+    ['then','then-canopy','A busy dancefloor under a white canopy at an early 2000s night'],
+    ['then','then-stage','Dancers in front of the stage at an early 2000s club night'],
+    ['then','then-booth','The crowd right up against the DJ booth'],
+    ['then','then-packed','A packed dancefloor seen from above, early 2000s'],
+    ['now','now-bar','A crowd with their hands up in a bar at a recent event'],
+    ['now','now-marquee','A full dancefloor under a starlit marquee ceiling, seen from the DJ booth'],
+    ['now','now-garden','DJ Sheps in headphones with a friend at an outdoor terrace set'],
+    ['now','now-beam','A starlit marquee dancefloor lit by a red beam, seen past the decks'],
+    ['now','now-tent','Dancing on a chequered floor in an open-sided marquee at night'],
+    ['now','now-handsup','Hands up on a pink-lit dancefloor, seen from behind the DJ laptop'],
+    ['now','now-disco','Disco lights across the ceiling over a busy dancefloor'],
+    ['now','now-purple','A purple-lit dancefloor seen from the DJ booth'],
+    ['now','now-halloween','A masked DJ at the decks behind Halloween hazard tape']
+  ];
+  (function(){
+    var lb=document.getElementById('lb');
+    if(!lb||!lb.showModal)return;
+    var track=document.getElementById('lb-track'),thumbs=document.getElementById('lb-thumbs'),
+        count=document.getElementById('lb-count'),prev=document.getElementById('lb-prev'),
+        next=document.getElementById('lb-next'),eras=lb.querySelectorAll('.lb-eras button'),
+        root=document.documentElement,cur=0,n=GALLERY.length,tbtns=[];
+    GALLERY.forEach(function(g,i){
+      var s=el('div','lb-slide '+g[0]),f=el('figure'),im=el('img'),c=el('figcaption'),b=el('b');
+      im.src='img/gallery/'+g[1]+'.jpg';im.alt=g[2];im.loading='lazy';im.decoding='async';
+      b.textContent=g[0]==='then'?'Then':'Now';c.appendChild(b);c.appendChild(document.createTextNode(g[2]));
+      f.appendChild(im);f.appendChild(c);s.appendChild(f);track.appendChild(s);
+      var t=el('button',g[0]+(i>0&&GALLERY[i-1][0]!==g[0]?' gap':''));
+      t.type='button';t.setAttribute('aria-label','Photo '+(i+1)+' of '+n);
+      var ti=el('img');ti.src=im.src;ti.alt='';ti.loading='lazy';t.appendChild(ti);
+      t.addEventListener('click',function(){go(i)});
+      thumbs.appendChild(t);tbtns.push(t);
+    });
+    function show(i){
+      cur=i;
+      count.textContent=(i+1)+' / '+n;
+      prev.disabled=i===0;next.disabled=i===n-1;
+      tbtns.forEach(function(t,k){t.setAttribute('aria-current',k===i?'true':'false')});
+      var era=GALLERY[i][0];
+      eras.forEach(function(e){e.setAttribute('aria-pressed',e.dataset.era===era?'true':'false')});
+      var t=tbtns[i],l=t.offsetLeft-(thumbs.clientWidth-t.offsetWidth)/2;
+      thumbs.scrollTo({left:l,behavior:reduce?'auto':'smooth'});
+    }
+    function go(i,instant){
+      i=Math.max(0,Math.min(n-1,i));
+      /* glide to the next photo; jump straight to one further away */
+      track.scrollTo({left:i*track.clientWidth,behavior:(instant||reduce||Math.abs(i-cur)>1)?'auto':'smooth'});
+      show(i);
+    }
+    var ticking=false;
+    track.addEventListener('scroll',function(){
+      if(ticking)return;ticking=true;
+      requestAnimationFrame(function(){
+        ticking=false;
+        var i=Math.round(track.scrollLeft/track.clientWidth);
+        if(i!==cur)show(i);
+      });
+    },{passive:true});
+    function open(i){
+      root.classList.add('lb-lock');
+      lb.showModal();
+      requestAnimationFrame(function(){go(i,true)});
+    }
+    document.querySelectorAll('.shots [data-i], #shots-all').forEach(function(b){
+      b.addEventListener('click',function(){open(+b.dataset.i||0)});
+    });
+    document.getElementById('lb-x').addEventListener('click',function(){lb.close()});
+    lb.addEventListener('close',function(){root.classList.remove('lb-lock')});
+    prev.addEventListener('click',function(){go(cur-1)});
+    next.addEventListener('click',function(){go(cur+1)});
+    eras.forEach(function(e){
+      e.addEventListener('click',function(){
+        for(var k=0;k<n;k++)if(GALLERY[k][0]===e.dataset.era){go(k);break}
+      });
+    });
+    /* tap the dark space around a photo to close */
+    track.addEventListener('click',function(e){if(e.target.classList.contains('lb-slide'))lb.close()});
+    lb.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}
+      else if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}
+      else if(e.key==='Home'){e.preventDefault();go(0)}
+      else if(e.key==='End'){e.preventDefault();go(n-1)}
+    });
+    window.addEventListener('resize',function(){if(lb.open)go(cur,true)});
+  })();
+
+  /* ================= SIGNUP (MailerLite, "REmember" group) =================
+     The on/off switch. Leave blank and the form shows "REmember opens soon" instead.
+     To switch on: from MailerLite's embedded-form code, copy the address in the
+     <form action="..."> (it looks like https://assets.mailerlite.com/jsonp/123456/forms/789012/subscribe)
+     and paste it between the quotes. */
+  var MAILERLITE_FORM_URL='';
+  var form=document.getElementById('signup'),em=document.getElementById('em'),pc=document.getElementById('pc');
+  if(MAILERLITE_FORM_URL)form.classList.remove('off');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!MAILERLITE_FORM_URL)return;
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em.value)){em.focus();em.style.borderColor='var(--re)';return}
+    var d=new FormData();
+    d.append('fields[email]',em.value.trim());
+    if(pc.value.trim())d.append('fields[z_i_p]',pc.value.trim()); /* MailerLite's built-in postcode field */
+    d.append('ml-submit','1');d.append('anticsrf','true');
+    form.classList.remove('failed');form.classList.add('busy');
+    fetch(MAILERLITE_FORM_URL,{method:'POST',body:d})
+      .then(function(r){return r.json()})
+      .then(function(j){if(!j||!j.success)throw j;form.classList.add('sent')})
+      .catch(function(err){console.warn('Signup failed:',err);form.classList.add('failed')})
+      .then(function(){form.classList.remove('busy')});
+  });
+})();
+</script>
+</body>
+</html>
