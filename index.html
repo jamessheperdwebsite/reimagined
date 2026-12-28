@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#070a12">
 <title>REimagined Events | House, Disco, Balearic, REworks</title>
-<meta name="description" content="REimagined Events: House, Disco, Balearic and REworks. Seasonal events at The Oatsheaf, Fleet, and a year-round community in between.">
+<meta name="description" content="Classic house, disco and Balearic records, with fresh REedits alongside the originals. See what’s on and listen to the REimagined mixes.">
 <link rel="canonical" href="https://reimaginedevents.co.uk/">
 <!-- Share preview (Facebook, WhatsApp, X). Image links must be full URLs on the live domain. -->
 <meta property="og:type" content="website">
@@ -16,7 +16,7 @@
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://reimaginedevents.co.uk/">
 <meta property="og:title" content="REimagined Events | House, Disco, Balearic, REworks">
-<meta property="og:description" content="REimagined Events: House, Disco, Balearic and REworks. Seasonal events at The Oatsheaf, Fleet, and a year-round community in between.">
+<meta property="og:description" content="Classic house, disco and Balearic records, with fresh REedits alongside the originals. See what’s on and listen to the REimagined mixes.">
 <meta property="og:image" content="https://reimaginedevents.co.uk/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -78,7 +78,6 @@ p{margin:0}
 .nav{display:flex;gap:28px;margin-left:auto;align-items:center}
 .nav a{font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--mute);transition:color .2s}
 .nav a:hover{color:var(--fg)}
-.nav .btn{color:#fff}
 .burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:var(--fg);width:44px;height:44px;border-radius:12px;cursor:pointer;font-family:inherit}
 .burger span{display:block;width:18px;height:2px;background:currentColor;margin:4px auto;transition:transform .2s,opacity .2s}
 .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
@@ -89,48 +88,42 @@ p{margin:0}
 .hero{position:relative;isolation:isolate;border-bottom:1px solid var(--line)}
 .hero::before{content:"";position:absolute;inset:0 0 0 28%;background:url("img/crowd.jpg") center 35%/cover no-repeat;z-index:-2}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--ink) 0%,var(--ink) 30%,rgba(7,10,18,.55) 62%,rgba(7,10,18,.15) 100%),linear-gradient(0deg,var(--ink) 0%,transparent 28%)}
-.hero .wrap{padding-block:clamp(48px,9vw,110px) clamp(40px,6vw,72px);display:grid;gap:40px}
+.hero .wrap{padding-block:clamp(40px,5vw,72px) clamp(36px,4vw,56px);display:grid;gap:40px}
 .hero .kick{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.75rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
 .hero .kick span+span::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--re);margin-right:22px;vertical-align:middle}
-.wordmark{font-size:clamp(3.3rem,13.4vw,11.5rem);font-weight:900;letter-spacing:-.055em;line-height:.9;margin:22px 0 0;position:relative;width:fit-content}
+.wordmark{font-size:clamp(2.8rem,8.4vw,7rem);font-weight:900;letter-spacing:-.055em;line-height:.9;margin:22px 0 0;position:relative;width:fit-content}
 .wordmark b{color:var(--re);position:relative}
 .wordmark b::after{content:"";position:absolute;left:0;right:-.04em;bottom:-.1em;height:.055em;background:var(--re);transform:skewX(-24deg);border-radius:2px}
 .wordmark{text-shadow:0 4px 40px rgba(0,0,0,.45)}
 .lockup{width:fit-content;max-width:100%}
 /* EVENTS line under the wordmark, with the orange rules from the final branding */
-.events-line{display:flex;align-items:center;gap:clamp(12px,2vw,24px);margin-top:clamp(30px,4.4vw,50px);font-size:clamp(1.1rem,2.8vw,2.3rem);font-weight:800;letter-spacing:.42em;line-height:1;padding-left:.42em}
+.events-line{display:flex;align-items:center;gap:clamp(12px,2vw,24px);margin-top:clamp(26px,2.6vw,36px);font-size:clamp(1.1rem,2.8vw,2.3rem);font-weight:800;letter-spacing:.42em;line-height:1;padding-left:.42em}
 .events-line::before,.events-line::after{content:"";flex:1;height:3px;background:var(--re);border-radius:2px}
-.swap{display:flex;align-items:baseline;gap:0;margin-top:14px;font-size:clamp(1.6rem,4.4vw,3rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;min-height:1.2em}
-.swap .re{font-weight:900}
-.swap .w{display:inline-block;transition:opacity .35s,transform .35s}
-.swap .w.out{opacity:0;transform:translateY(-.35em)}
-.swap .w.in{opacity:0;transform:translateY(.35em)}
-.swap-note{color:var(--mute);margin-top:6px;max-width:44ch;min-height:3.2em;font-size:.95rem}
-.promise{margin-top:22px;font-size:clamp(1.05rem,1.8vw,1.3rem);max-width:30ch;font-weight:500}
+.promise{margin-top:28px;font-size:clamp(1.45rem,3vw,2.3rem);max-width:24ch;font-weight:800;line-height:1.15}
+.intro{margin-top:16px;max-width:54ch;color:#d4d7e0;font-size:clamp(.95rem,1.3vw,1.08rem)}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.script-tag{position:absolute;right:var(--gut);bottom:clamp(150px,18vw,230px);font-family:var(--script);font-size:clamp(1.6rem,3.2vw,2.8rem);color:var(--ember);line-height:1.05;transform:rotate(-7deg);text-align:right;text-shadow:0 2px 20px rgba(0,0,0,.6);pointer-events:none}
 
-/* next-event card */
-.next{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;background:rgba(14,19,32,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:16px;width:fit-content;max-width:100%}
-.next img{width:112px;height:auto;border-radius:10px}
-.next .lab{font-size:.68rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--re)}
-.next h3{margin:6px 0 2px;font-size:1.3rem}
-.next .meta{color:var(--mute);font-size:.85rem}
-.count{display:flex;gap:14px;margin-top:12px;font-variant-numeric:tabular-nums}
-.count div{display:flex;flex-direction:column;align-items:flex-start;min-width:40px}
-.count strong{font-size:1.5rem;font-weight:800;line-height:1}
-.count span{font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-top:4px}
+/* section carousel */
+.band{display:flex;align-items:stretch;background:var(--re);color:var(--ink)}
+.band ul{flex:1;min-width:0;display:flex;list-style:none;margin:0;padding:0;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+.band ul::-webkit-scrollbar{display:none}
+.band li{flex:0 0 calc(100%/3);scroll-snap-align:start}
+.band a{display:grid;place-items:center;height:100%;min-height:60px;padding:14px 12px;font-weight:800;font-size:1.05rem;line-height:1.2;text-align:center;text-decoration:none}
+.band a:hover{text-decoration:underline;text-underline-offset:5px}
+.band button{flex:none;width:56px;border:0;background:var(--ink);color:var(--fg);font:inherit;font-size:1.3rem;cursor:pointer}
+.band button:hover{background:var(--ink-3)}
+.band a:focus-visible{outline:3px solid var(--ink);outline-offset:-6px}
+.band button:focus-visible{outline-offset:-5px}
+@media (max-width:760px){.band li{flex-basis:100%}}
 
-/* marquee */
-.band{background:var(--re);color:#fff;overflow:hidden;transform:rotate(-1.2deg);margin:-2px -20px;position:relative;z-index:3}
-.band .track{display:flex;width:max-content;animation:slide 32s linear infinite}
-.band span{padding:14px 0;font-weight:800;font-size:1.05rem;letter-spacing:.3em;text-transform:uppercase;white-space:nowrap}
-.band span::after{content:"\2022";margin:0 1.6em}
-@keyframes slide{to{transform:translateX(-50%)}}
-
-section{padding-block:clamp(64px,10vw,120px)}
+section{padding-block:clamp(56px,8vw,104px)}
 .sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px 40px;margin-bottom:44px}
 .sec-head .lede{max-width:44ch}
+section,#ch1{scroll-margin-top:68px}
+.ev-msg a,.photo-note a{color:var(--fg)}
+.nye{width:min(100%,560px);margin:0 auto 28px}
+.nye img{width:100%;border-radius:14px}
+.photo-note{color:var(--mute);font-size:.88rem;text-align:center;margin:0 auto 30px;max-width:60ch}
 
 /* events */
 .feature{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:center;background:linear-gradient(135deg,#1a1030 0%,var(--ink-2) 60%);border:1px solid rgba(180,140,255,.28);border-radius:26px;padding:clamp(18px,3vw,36px);margin-bottom:28px}
@@ -160,34 +153,29 @@ section{padding-block:clamp(64px,10vw,120px)}
 .card.soon{border-style:dashed;justify-content:center;background:repeating-linear-gradient(135deg,var(--ink-2) 0 14px,#101626 14px 28px)}
 .card.soon .bd{justify-content:center;padding:32px 24px;gap:10px}
 .card.soon .big{font-size:clamp(2rem,9vw,3rem);font-weight:900;letter-spacing:-.04em;line-height:1;overflow-wrap:break-word}
-.card.pitch{background:var(--re);border-color:var(--re);justify-content:center}
-.card.pitch .bd{padding:32px 24px;gap:12px;justify-content:center}
-.card.pitch .date{color:#fff}
-.card.pitch .btn{background:#fff;color:var(--ink);border-color:#fff;align-self:flex-start}
-.card.pitch:hover{border-color:#fff}
 [hidden]{display:none!important}
-.next.noimg{grid-template-columns:minmax(0,1fr)}
-.next.live .count{display:none}
 .feature.nopic{grid-template-columns:minmax(0,1fr)}
 .feature .btn{margin-top:24px}
 .ev-msg{border:1px dashed var(--line);border-radius:18px;padding:28px 24px;color:var(--mute);text-align:center;margin-bottom:28px}
 
 /* proof numbers */
 .proof{background:var(--ink-2);border-block:1px solid var(--line);padding-block:clamp(40px,6vw,64px)}
-.proof .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px}
-.proof .n{font-size:clamp(2.4rem,5vw,3.8rem);font-weight:900;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
-.proof .n small{font-size:.5em;color:var(--re);margin-left:2px}
-.proof p{color:var(--mute);font-size:.88rem;margin-top:8px;max-width:26ch}
+.proof figure{margin-block:0;display:grid;grid-template-columns:minmax(0,640px) minmax(0,1fr);gap:clamp(18px,4vw,48px);align-items:center}
+.proof img{width:100%;border-radius:16px}
+.proof figcaption{font-size:clamp(1.2rem,2.4vw,1.8rem);font-weight:800;line-height:1.2;max-width:16ch}
+@media (max-width:760px){.proof figure{grid-template-columns:minmax(0,1fr)}.proof figcaption{font-size:1rem;max-width:none}}
 
 /* RE language */
-.lang-quote{font-size:clamp(1.7rem,4vw,3rem);font-weight:800;line-height:1.1;letter-spacing:-.03em;max-width:22ch;margin-bottom:48px}
+.lang-quote{font-size:clamp(1.7rem,4vw,3rem);font-weight:800;line-height:1.1;letter-spacing:-.03em;max-width:22ch;margin-bottom:32px}
 .lang-quote em{font-style:normal;color:var(--re)}
 .words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden}
-.word{background:var(--ink);padding:26px 24px 28px;transition:background .25s}
+.word{display:flex;flex-direction:column;background:var(--ink);padding:26px 24px 28px;transition:background .25s;text-decoration:none}
+.word:focus-visible{outline-offset:-4px}
 .word:hover{background:var(--ink-3)}
 .word .t{font-size:1.9rem;font-weight:800;letter-spacing:-.04em;line-height:1}
 .word .t b{color:var(--re);font-weight:900}
-.word p{color:var(--mute);font-size:.88rem;margin-top:12px}
+.word .d{color:var(--mute);font-size:.88rem;margin:12px 0 16px}
+.word .go{margin-top:auto;font-size:.86rem;font-weight:700;text-decoration:underline;text-decoration-color:var(--re);text-underline-offset:5px}
 
 /* mixes */
 .mixes{background:linear-gradient(180deg,var(--ink) 0%,var(--ink-2) 100%)}
@@ -293,39 +281,20 @@ html.lb-lock{overflow:hidden}
 .q p{font-size:1.05rem;font-weight:500;line-height:1.5}
 .q cite{font-style:normal;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:auto}
 
+.rig-t{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:800;line-height:1.1}
+
 /* venues */
 .venue{position:relative;isolation:isolate;border-radius:28px;overflow:hidden;border:1px solid var(--line);min-height:560px;display:grid;align-items:end}
 .venue::before{content:"";position:absolute;inset:0;background:url("img/decks.jpg") center/cover no-repeat;z-index:-2}
 .venue::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,10,18,.96) 0%,rgba(7,10,18,.82) 45%,rgba(7,10,18,.15) 100%)}
 .venue .in{padding:clamp(24px,5vw,60px);display:grid;gap:26px;max-width:720px}
 .venue h2 .re{display:inline}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.step{border:1px solid var(--line);background:rgba(14,19,32,.7);border-radius:14px;padding:16px}
-.step .t{font-size:1.15rem;font-weight:800;letter-spacing:-.03em}
-.step .t b{color:var(--re)}
-.step p{color:var(--mute);font-size:.82rem;margin-top:6px}
-.route{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:8px 0;align-items:center;font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
-.route li{display:flex;align-items:center;color:var(--mute)}
-.route li.here{color:var(--fg)}
-.route li+li::before{content:"";width:34px;height:2px;background:var(--line);margin:0 10px}
-.route li::after{content:"";width:10px;height:10px;border-radius:50%;border:2px solid var(--mute);margin-left:10px;order:2}
-.route li.here::after{background:var(--re);border-color:var(--re)}
-@media (max-width:640px){
-  .route{flex-direction:column;align-items:stretch;gap:0}
-  .route li{position:relative;padding:0 0 18px 22px;margin-left:5px;border-left:2px solid var(--line);line-height:1.4}
-  .route li:last-child{border-left-color:transparent;padding-bottom:0}
-  .route li+li::before{content:none}
-  .route li::after{position:absolute;left:-6px;top:.15em;margin:0;background:var(--ink)}
-  .route li.here::after{background:var(--re)}
-}
 .venue .sc{position:absolute;right:clamp(20px,4vw,56px);top:clamp(20px,4vw,48px);font-family:var(--script);font-size:clamp(1.8rem,3.4vw,3rem);color:var(--ember);transform:rotate(-6deg);text-align:right;line-height:1.05;text-shadow:0 2px 18px rgba(0,0,0,.6)}
 
 /* join */
 .join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
+.join:has(form.off){grid-template-columns:minmax(0,1fr)}
 .join h2{font-size:clamp(2.2rem,6vw,4.4rem)}
-.cycle{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:22px;font-weight:800;letter-spacing:-.02em;font-size:.95rem}
-.cycle span{padding:6px 14px;border:1px solid var(--line);border-radius:999px}
-.cycle span.hot{background:var(--re);border-color:var(--re)}
 form{display:grid;gap:14px;background:var(--ink-2);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,34px)}
 label{font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
 input[type=email],input[type=text]{width:100%;margin-top:8px;background:var(--ink);border:1px solid var(--line);color:var(--fg);border-radius:12px;padding:15px 16px;font:inherit;font-size:1rem}
@@ -336,17 +305,10 @@ input:focus{outline:none;border-color:var(--re)}
 form.sent .ok{display:block}
 #signup.sent .fields{display:none}
 #signup .fields{display:grid;gap:14px}
-.ml-soon{display:none}
-#signup.off .fields{display:none}
-form.off .ml-soon{display:grid;gap:10px}
-.ml-soon strong{font-size:1.25rem;line-height:1.25}
-.ml-soon p{color:var(--mute)}
+form.off{display:none}
 .err{display:none;color:var(--re);font-size:.85rem;font-weight:600}
 form.failed .err{display:block}
 form.busy button[type=submit]{opacity:.6;pointer-events:none}
-.social{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:6px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-.social a{color:var(--mute);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px;transition:color .2s,border-color .2s}
-.social a:hover{color:var(--fg);border-color:var(--re)}
 
 /* footer */
 footer{border-top:1px solid var(--line);padding-block:48px 56px;background:var(--ink)}
@@ -364,11 +326,9 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
   .nav{position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--ink);border-bottom:1px solid var(--line);padding:8px var(--gut) 20px;display:none}
   .nav.open{display:flex}
   .nav a{padding:14px 0;border-bottom:1px solid var(--line);font-size:.8rem}
-  .nav .btn{margin-top:16px;justify-content:center;border-bottom:2px solid var(--re)}
   .burger{display:block}
   .hero::before{inset:0 0 0 0;background-position:62% 30%}
   .hero::after{background:linear-gradient(180deg,rgba(7,10,18,.55) 0%,rgba(7,10,18,.82) 55%,var(--ink) 100%)}
-  .script-tag{display:none}
   .feature,.join,.resident,.rig,.mix-hero{grid-template-columns:minmax(0,1fr)}
   .feature .pic{max-width:380px}
   .resident .pic{max-width:460px}
@@ -381,14 +341,12 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
   .cta-row .btn{padding:13px 20px;letter-spacing:.08em}
   .hero .kick{letter-spacing:.16em;gap:6px 14px}
   .hero .kick span+span::before{margin-right:14px}
-  .next{grid-template-columns:minmax(0,1fr)}
-  .next img{width:100%;max-width:220px}
   .spec li{flex-direction:column;gap:4px}
   .spec li span:last-child{text-align:left}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .band .track,.sleeve .disc{animation:none}
+  .sleeve .disc{animation:none}
   *{transition-duration:.01ms!important}
 }
 </style>
@@ -404,8 +362,7 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
       <a href="#mixes">Mixes</a>
       <a href="#residents">Residents</a>
       <a href="#venues">Venues</a>
-      <a href="#join">Community</a>
-      <a class="btn sm" href="#events">Book a table</a>
+      <a href="#community">Community</a>
     </nav>
   </div>
 </header>
@@ -414,110 +371,57 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
 
 <!-- HERO -->
 <div class="hero">
-  <div class="script-tag" aria-hidden="true">Good music,<br>brighter days.</div>
   <div class="wrap">
     <div>
       <div class="kick"><span>House</span><span>Disco</span><span>Balearic</span><span>REworks</span></div>
-      <div class="lockup">
-        <h1 class="wordmark" aria-label="REimagined Events"><b>RE</b>imagined</h1>
+      <div class="lockup" role="img" aria-label="REimagined Events">
+        <p class="wordmark" aria-hidden="true"><b>RE</b>imagined</p>
         <p class="events-line" aria-hidden="true">EVENTS</p>
       </div>
-      <div class="swap" aria-hidden="true"><span class="re">RE</span><span class="w" id="word">connect</span></div>
-      <p class="swap-note" id="wordnote" aria-hidden="true">Community and shared music.</p>
-      <p class="promise">The records that shaped a generation. Reworked for today's dancefloor.</p>
+      <h1 class="promise">The records that shaped a generation. Reworked for today’s dancefloor.</h1>
+      <p class="intro">You know the hook. Then the bassline takes you somewhere new. At REimagined nights, we REvisit classic house, disco and Balearic records, bringing forgotten favourites and fresh REedits back to the dancefloor alongside the originals.</p>
       <div class="cta-row">
-        <a class="btn" href="#events">See what's on</a>
-        <a class="btn ghost" href="#mixes">Hear the mixes</a>
+        <a class="btn" href="#events">See what’s on</a>
+        <a class="btn ghost" href="#ch1">Listen to Chapter 1</a>
       </div>
     </div>
-
-    <!-- Filled in from the events Sheet (see the EVENTS script near the bottom) -->
-    <aside class="next" id="next" aria-label="Next event" hidden>
-      <img id="next-img" src="" alt="">
-      <div>
-        <div class="lab" id="next-lab">Next up</div>
-        <h3 id="next-title"></h3>
-        <div class="meta" id="next-meta"></div>
-        <div class="count" id="count" role="timer" aria-live="off">
-          <div><strong data-u="d">00</strong><span>Days</span></div>
-          <div><strong data-u="h">00</strong><span>Hours</span></div>
-          <div><strong data-u="m">00</strong><span>Mins</span></div>
-          <div><strong data-u="s">00</strong><span>Secs</span></div>
-        </div>
-      </div>
-    </aside>
   </div>
 </div>
 
-<div class="band" aria-hidden="true">
-  <div class="track">
-    <span>The Sound</span><span>The Events</span><span>The Community</span><span>House</span><span>Disco</span><span>Balearic</span><span>REworks</span>
-    <span>The Sound</span><span>The Events</span><span>The Community</span><span>House</span><span>Disco</span><span>Balearic</span><span>REworks</span>
-  </div>
-</div>
+<!-- CAROUSEL: every item must link to a real section -->
+<nav class="band" id="band" aria-label="Explore REimagined">
+  <button type="button" id="band-prev" aria-label="Previous">&larr;</button>
+  <ul id="band-track">
+    <li><a href="#events">What’s on</a></li>
+    <li><a href="#mixes">Listen to the mixes</a></li>
+    <li><a href="#residents">Meet the residents</a></li>
+    <li><a href="#venues">Bring us to your venue</a></li>
+    <li><a href="#community">Join the community</a></li>
+  </ul>
+  <button type="button" id="band-next" aria-label="Next">&rarr;</button>
+</nav>
 
 <!-- EVENTS -->
 <section id="events">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <p class="eyebrow">The programme</p>
-        <h2>Fewer, stronger<br>events.</h2>
+        <h2>What’s on</h2>
       </div>
-      <p class="lede">Each night is built to be worth waiting for. Proper sound, proper lighting, a running order and a reason to dress up. Fleet is home. Warwick and Leamington are next.</p>
+      <p class="lede">A few records you know by heart, a forgotten favourite and something you’ll want to ask the DJ about. Here’s where to catch the next REimagined night.</p>
     </div>
 
-    <!-- Events are built from the Google Sheet by the EVENTS script near the bottom -->
-    <p class="ev-msg" id="ev-msg" hidden></p>
-    <noscript><p class="ev-msg">Turn on JavaScript to see upcoming dates, or follow REimagined Events on Facebook.</p></noscript>
+    <!-- NYE poster. Part of the page, so it shows even if the events Sheet is slow or down.
+         The EVENTS script hides it at data-until and skips the Sheet row with the same data-date.
+         After the event this block can be deleted. -->
+    <div class="nye" id="nye" data-date="2026-12-31" data-until="2027-01-01T01:00:00Z">
+      <img src="img/p-nye.jpg" width="1061" height="1366" alt="New Year’s Eve at The Oat Sheaf, Fleet. Thursday 31 December 2026. DJ Sheps, 10pm–1am.">
+    </div>
+
+    <!-- Later events are built from the Google Sheet by the EVENTS script near the bottom -->
+    <p class="ev-msg" id="ev-msg" hidden>Our next date will be announced on the <a href="https://www.facebook.com/REimaginedevents" target="_blank" rel="noopener">REimagined Facebook page</a>.</p>
     <div id="ev-feature"></div>
-
-    <div class="cards" id="ev-cards">
-      <!-- Placeholder until a date and venue are confirmed. When they are, add the event to the Sheet and delete this card. -->
-      <article class="card soon">
-        <div class="bd">
-          <span class="date">Coming soon</span>
-          <div class="big">Warwick &amp; Leamington</div>
-          <p class="where">Venue and date to be announced.</p>
-          <div class="foot"><span class="chip">New town</span><a class="btn sm ghost" href="#join">Be first to know</a></div>
-        </div>
-      </article>
-      <article class="card pitch">
-        <div class="bd">
-          <span class="date">For venues</span>
-          <h3>Want REimagined at yours?</h3>
-          <p class="where" style="color:#fff">Same sound, your room. Tell us about it.</p>
-          <a class="btn sm" href="mailto:hello@reimaginedevents.co.uk?subject=Venue%20enquiry">Pitch your venue</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- PROOF -->
-<div class="proof">
-  <div class="wrap grid">
-    <div><div class="n">25<small>+</small></div><p>Years of resident experience behind the decks. Classic house, disco and Balearic, played first hand.</p></div>
-    <div><div class="n">4000<small>W</small></div><p>Two 2000W full-range speakers plus a dedicated subwoofer, at every event.</p></div>
-    <div><div class="n">5<small>/5</small></div><p>Rated by the people who have booked and danced. Eight reviews on Bark.</p></div>
-  </div>
-</div>
-
-<!-- RE LANGUAGE -->
-<section id="language">
-  <div class="wrap">
-    <p class="eyebrow">The language</p>
-    <p class="lang-quote">Everything builds with a <em>RE</em>. Great music doesn't belong to one generation.</p>
-    <div class="words">
-      <div class="word"><div class="t"><b>RE</b>connect</div><p>Community and shared music, all year round.</p></div>
-      <div class="word"><div class="t"><b>RE</b>discover</div><p>Hidden gems and overlooked classics.</p></div>
-      <div class="word"><div class="t"><b>RE</b>member</div><p>Nostalgia for those who were there. Discovery for those who weren't.</p></div>
-      <div class="word"><div class="t"><b>RE</b>live</div><p>Defining musical moments, live on the night.</p></div>
-      <div class="word"><div class="t"><b>RE</b>wind</div><p>Journeys through house and club culture.</p></div>
-      <div class="word"><div class="t"><b>RE</b>lease</div><p>New and upfront music, side by side with the classics.</p></div>
-      <div class="word"><div class="t"><b>RE</b>works</div><p>Familiar favourites, edited and reworked. Never a retro playlist.</p></div>
-      <div class="word"><div class="t"><b>RE</b>sident</div><p>The resident DJ series, with carefully chosen guests.</p></div>
-    </div>
+    <div class="cards" id="ev-cards"></div>
   </div>
 </section>
 
@@ -526,10 +430,9 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <p class="eyebrow">REmixes</p>
-        <h2>The party doesn't<br>stop at close.</h2>
+        <h2><span class="re">RE</span>mixes</h2>
       </div>
-      <p class="lede">The REimagined mix series. Resident mixes and live sets from the events, starting with Chapter 1.</p>
+      <p class="lede">Take the sound of the dancefloor home. Start with Chapter 1, then dig into the full collection on SoundCloud for disco edits, Balearic grooves and house classics.</p>
     </div>
 
     <div class="mix-hero" id="ch1">
@@ -538,12 +441,11 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
         <img class="cover" src="img/mix-chapter-1.jpg" alt="REimagined Chapter 1 mix artwork, DJ Sheps, house, disco, Balearic and reworks" loading="lazy">
       </div>
       <div>
-        <p class="eyebrow">The first REimagined mix</p>
         <h3 class="t"><span class="re">RE</span>imagined<br>Chapter 1</h3>
         <div class="tags"><span class="chip">Mixed by DJ Sheps</span><span class="chip">House</span><span class="chip">Disco</span><span class="chip">Balearic</span><span class="chip">REworks</span></div>
-        <p class="lede">The opening chapter of the REimagined mix series, out now. The sound of the nights, recorded for the days in between.</p>
         <iframe class="sc-embed" id="ch1-player" title="REimagined Chapter 1 by DJ Sheps on SoundCloud" loading="lazy" allow="autoplay"
           src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/reimaginedevents/reimagined-chapter-1&amp;color=%23ff4a12&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=false"></iframe>
+        <p class="photo-note" style="text-align:left;margin:12px 0 0"><a href="https://soundcloud.com/reimaginedevents/reimagined-chapter-1" target="_blank" rel="noopener">Listen to Chapter 1 on SoundCloud</a></p>
       </div>
     </div>
 
@@ -553,16 +455,25 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
       <div class="mix-list" id="mix-list"></div>
     </div>
 
-    <div class="mix soon" style="margin-top:22px">
-      <div class="num">02</div>
-      <div>
-        <h3>Chapter 2</h3>
-        <div class="sub">Next in the series. Join REmember to hear it first.</div>
-      </div>
-    </div>
-
     <div class="links">
-      <a class="btn ghost sm" href="https://soundcloud.com/reimaginedevents" target="_blank" rel="noopener">Follow on SoundCloud</a>
+      <a class="btn" href="https://soundcloud.com/reimaginedevents" target="_blank" rel="noopener">Explore all mixes on SoundCloud</a>
+    </div>
+  </div>
+</section>
+
+<!-- RE LANGUAGE: each word leads to something to hear, see or join -->
+<section id="language">
+  <div class="wrap">
+    <p class="lang-quote">Everything builds with a <em>RE</em>.</p>
+    <div class="words">
+      <a class="word" href="#ch1"><span class="t"><b>RE</b>mix</span><span class="d">The sound of the dancefloor, recorded to take home.</span><span class="go">Play Chapter 1</span></a>
+      <a class="word" href="https://soundcloud.com/reimaginedevents/soundcheck-sheps-good-times" target="_blank" rel="noopener"><span class="t"><b>RE</b>work</span><span class="d">Familiar favourites in edits you may not have heard.</span><span class="go">Hear the edits in Good Times</span></a>
+      <a class="word" href="#then-now"><span class="t"><b>RE</b>create</span><span class="d">The feeling of a full dancefloor.</span><span class="go">See the photos</span></a>
+      <a class="word" href="https://www.facebook.com/groups/2273251550140163" target="_blank" rel="noopener"><span class="t"><b>RE</b>connect</span><span class="d">Swap tracks with people who love the same records.</span><span class="go">Join the Facebook group</span></a>
+      <a class="word" href="https://soundcloud.com/reimaginedevents" target="_blank" rel="noopener"><span class="t"><b>RE</b>discover</span><span class="d">Forgotten favourites and overlooked classics.</span><span class="go">Explore the mixes</span></a>
+      <a class="word" href="https://www.facebook.com/groups/2273251550140163" target="_blank" rel="noopener"><span class="t"><b>RE</b>member</span><span class="d">Club memories, from people who were there.</span><span class="go">Share yours in the group</span></a>
+      <a class="word" href="#then-now"><span class="t"><b>RE</b>live</span><span class="d">Looking back at the nights that got us here.</span><span class="go">Then &amp; Now</span></a>
+      <a class="word" href="#residents"><span class="t"><b>RE</b>sident</span><span class="d">The DJ behind the decks.</span><span class="go">Meet DJ Sheps</span></a>
     </div>
   </div>
 </section>
@@ -572,10 +483,8 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <p class="eyebrow">Resident DJs</p>
-        <h2>The <span class="re">RE</span>sidents.</h2>
+        <h2><span class="re">RE</span>sidents</h2>
       </div>
-      <p class="lede">The DJs behind every REimagined night.</p>
     </div>
 
     <div class="res-grid">
@@ -583,44 +492,38 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
         <div class="pic"><img src="img/sheps-brand.jpg" alt="DJ Sheps artwork for REimagined Events: house, disco, Balearic, reworks" loading="lazy"></div>
         <div>
           <h3>DJ Sheps</h3>
-          <p class="role">Founder &amp; resident DJ &middot; 25 years on the decks</p>
-          <p class="lede">REimagined started with DJ Sheps: classic house, disco and Balearic, played by someone who was there the first time. Every REimagined night carries that sound, with familiar records reworked as REmixes and REedits and a crowd read from the first track to the last.</p>
-          <div class="tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px"><span class="chip">House</span><span class="chip">Disco</span><span class="chip">Balearic</span><span class="chip">REworks</span></div>
-          <div class="cta-row"><a class="btn" href="#ch1">Hear Chapter 1</a></div>
+          <p class="role">Resident DJ</p>
+          <p class="lede">Based in Warwick, DJ Sheps brings over 20 years’ experience to the decks. His sets draw on funk, disco, Motown and party classics from the 70s, 80s and 90s. You might hear Bowie or Prince, Chaka Khan or Chic, then a Happy Mondays or Stone Roses favourite in an edit you’ve never heard before.</p>
+          <p class="lede">House and Ibiza classics are a speciality. Listen to his mixes on SoundCloud for a taste of the reworks and exclusive edits he brings to the dancefloor.</p>
+          <div class="cta-row"><a class="btn" href="https://soundcloud.com/reimaginedevents" target="_blank" rel="noopener">Listen on SoundCloud</a></div>
         </div>
       </article>
       <article class="res-card">
-        <span class="date">DJs</span>
         <h3>Play for REimagined.</h3>
-        <p>House, disco and Balearic selectors who know the originals. Send us a mix.</p>
-        <a class="btn sm ghost" href="mailto:hello@reimaginedevents.co.uk?subject=DJ%20mix">Get in touch</a>
+        <p>House, disco and Balearic selectors who know the originals. We’d like to hear what you play.</p>
+        <a class="btn sm ghost" href="mailto:hello@reimaginedevents.co.uk?subject=DJ%20mix">Send us a mix</a>
       </article>
     </div>
 
-    <div class="rig">
-      <div>
-        <p class="eyebrow">The production</p>
-        <h2>Every night,<br>the full rig.</h2>
-      </div>
-      <ul class="spec" style="margin-top:0">
-        <li><span>Sound</span><span>2 &times; Alto TS315 15-inch, 2000W</span></li>
-        <li><span>Low end</span><span>Dedicated subwoofer</span></li>
-        <li><span>Visuals</span><span>Lighting rig, lasers, controlled smoke</span></li>
-        <li><span>Booth</span><span>DJ booth, backdrops and event dressing</span></li>
-      </ul>
-    </div>
   </div>
 </section>
 
+<!-- PHOTO -->
+<div class="proof">
+  <figure class="wrap">
+    <img src="img/gallery/now-handsup.jpg" alt="Hands up on a pink-lit dancefloor, seen from behind the DJ laptop" loading="lazy">
+    <figcaption>The view from the booth at a DJ Sheps booking.</figcaption>
+  </figure>
+</div>
+
 <!-- VOICES -->
-<section class="voices">
+<section class="voices" id="then-now">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <p class="eyebrow">What people say</p>
-        <h2>Then and now.</h2>
+        <h2>Then &amp; Now</h2>
       </div>
-      <p class="lede">The same passion since the early Soundcheck Sheps days, with bigger rooms and better sound. Rated 5/5 across eight reviews on Bark.</p>
+      <p class="lede">Before REimagined came Soundcheck Sheps: DJ Sheps’ own bookings, from early 2000s club nights to recent parties. These photos and the review below are from those days.</p>
     </div>
     <!-- Photos from James (WhatsApp, about 640px wide; these are the only sizes he has, and all are cleared to use).
          Tapping a photo opens the viewer at that photo. The full list is GALLERY in the script near the bottom;
@@ -652,20 +555,11 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
       <div class="lb-thumbs" id="lb-thumbs"></div>
     </dialog>
     <div class="quotes">
-      <figure class="q" style="margin:0">
-        <div class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;James has amazing taste in music and can read a crowd perfectly. The dance floor was full all night!&rdquo;</p>
-        <cite>Sarah T. &middot; Bark</cite>
-      </figure>
-      <figure class="q" style="margin:0">
-        <div class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;Great mixing skills and professional set up. Would highly recommend.&rdquo;</p>
-        <cite>Mark R. &middot; Bark</cite>
-      </figure>
+      <!-- The Sarah T. and Mark R. quotes and the Bark 5/5 (eight reviews) were taken off until they are checked against his Bark profile. -->
       <figure class="q" style="margin:0">
         <div class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
         <p>&ldquo;James &lsquo;blew the roof off&rsquo; our party. He TOTALLY NAILED IT!&rdquo;</p>
-        <cite>Paul V. &middot; 50th birthday, 2019 &middot; <a href="https://www.addtoevent.co.uk/soundcheck-sheps" target="_blank" rel="noopener">Read the full review</a></cite>
+        <cite>Paul V. &middot; 50th birthday, 2019 &middot; <a href="https://www.addtoevent.co.uk/soundcheck-sheps" target="_blank" rel="noopener">Read the full review on Add to Event</a></cite>
       </figure>
     </div>
   </div>
@@ -678,44 +572,44 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
       <div class="sc" aria-hidden="true">More than<br>events.</div>
       <div class="in">
         <div>
-          <p class="eyebrow">For venues</p>
-          <h2>Let's <span class="re">RE</span>imagine<br>your venue.</h2>
+          <h2>Bring <span class="re">RE</span>imagined<br>to your venue</h2>
         </div>
-        <p class="lede" style="color:#d4d7e0">Destination events that bring people in on a quiet night. Longer dwell times, more food and drink, and a reason to come back. You run the venue. We build the event around it.</p>
-        <p class="lede" style="color:#d4d7e0">Fleet and The Oat Sheaf are home. Warwick and Leamington are the next local step. After that, partner-led nights in the South West and the North.</p>
-        <div class="steps">
-          <div class="step"><div class="t"><b>RE</b>connect</div><p>Tell us about your space and your crowd.</p></div>
-          <div class="step"><div class="t"><b>RE</b>create</div><p>We shape the night and plan the campaign.</p></div>
-          <div class="step"><div class="t"><b>RE</b>launch</div><p>Doors open. Sound, lights and booth arrive ready.</p></div>
+        <p class="lede" style="color:#d4d7e0">Got a terrace that comes alive in summer, or a room made for a winter party? We build the night around your space and your crowd. We bring the DJ, sound, lighting, artwork and promotion. Together we agree the date, the format and how guests book with you.</p>
+        <p class="lede" style="color:#d4d7e0">Tell us what you want from the night too, whether that’s a busier bar or guests who come back.</p>
+        <div>
+          <div class="cta-row" style="margin-top:0"><a class="btn" href="mailto:hello@reimaginedevents.co.uk?subject=Venue%20night&amp;body=Venue%20name%3A%0D%0ATown%3A%0D%0ASpace%3A%0D%0ADate%20or%20season%20in%20mind%3A%0D%0A">Discuss a venue night</a></div>
+          <p class="photo-note" style="text-align:left;margin:14px 0 0;color:#d4d7e0">Tell us your venue name, town, space and the date or season you have in mind.</p>
         </div>
-        <ol class="route" aria-label="Where REimagined is heading">
-          <li class="here">Fleet</li>
-          <li>Warwick &amp; Leamington</li>
-          <li>South West</li>
-          <li>North</li>
-        </ol>
-        <div class="cta-row" style="margin-top:6px"><a class="btn" href="mailto:hello@reimaginedevents.co.uk?subject=Venue%20enquiry">Pitch your venue</a></div>
       </div>
+    </div>
+    <div class="rig">
+      <div>
+        <h3 class="rig-t">A setup agreed for your room</h3>
+        <p class="lede" style="margin-top:14px">We choose from this kit once we know the space.</p>
+      </div>
+      <ul class="spec" style="margin-top:0">
+        <li><span>Sound</span><span>2 &times; Alto TS315 15-inch speakers, 2000W each</span></li>
+        <li><span>Low end</span><span>Dedicated subwoofer</span></li>
+        <li><span>Visuals</span><span>Lighting rig, lasers, controlled smoke</span></li>
+        <li><span>Booth</span><span>DJ booth, backdrops and event dressing</span></li>
+      </ul>
     </div>
   </div>
 </section>
 
 <!-- JOIN -->
-<section id="join" style="padding-top:0">
+<section id="community" style="padding-top:0">
   <div class="wrap join">
     <div>
-      <p class="eyebrow">Always on</p>
-      <h2>The event ends.<br><span class="re">RE</span>imagined continues.</h2>
-      <div class="cycle" aria-hidden="true">
-        <span>REveal</span><span>REconnect</span><span class="hot">EVENT</span><span>RElive</span><span>REmix</span>
+      <h2><span class="re">RE</span>connect</h2>
+      <p class="lede" style="margin-top:20px">Which record takes you straight back to the dancefloor? Join our Facebook group to swap tracks, share club memories and discover a new favourite. Follow the REimagined Events page for official news and event announcements.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://www.facebook.com/groups/2273251550140163" target="_blank" rel="noopener">Join the Facebook group</a>
+        <a class="btn ghost" href="https://www.facebook.com/REimaginedevents" target="_blank" rel="noopener">Follow the Facebook page</a>
       </div>
     </div>
-    <!-- Starts "off" (coming-soon note). The script switches it on when MAILERLITE_FORM_URL is filled in. -->
+    <!-- Hidden until the mailing list is ready. The script shows it when MAILERLITE_FORM_URL is filled in. -->
     <form id="signup" class="off" novalidate>
-      <div class="ml-soon">
-        <strong>REmember opens soon.</strong>
-        <p>Our mailing list is nearly ready. Until then, join the Facebook group below for NYE news and first word on new dates.</p>
-      </div>
       <div class="fields">
         <div>
           <label for="em">Email address</label>
@@ -726,15 +620,10 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
           <input id="pc" type="text" placeholder="GU51" autocomplete="postal-code">
         </div>
         <button class="btn" type="submit">Join REmember</button>
-        <p class="hint">Event news, early access to tickets and table requests, private mix drops, guest-list windows and first access to future events. No spam. Unsubscribe any time. See our <a href="privacy.html">privacy notice</a>.</p>
+        <p class="hint">Event news, private mix drops, guest-list windows and first access to future events. No spam. Unsubscribe any time. See our <a href="privacy.html">privacy notice</a>.</p>
       </div>
       <p class="err" role="alert">Sorry, that didn't go through. Please try again in a minute.</p>
       <p class="ok" role="status">Nearly there. Check your inbox and tap the link to confirm you're in REmember.</p>
-      <div class="social">
-        <a href="https://www.facebook.com/REimaginedevents" target="_blank" rel="noopener">Facebook</a>
-        <a href="https://www.facebook.com/groups/2273251550140163" target="_blank" rel="noopener">Facebook group</a>
-        <a href="https://soundcloud.com/reimaginedevents" target="_blank" rel="noopener">SoundCloud</a>
-      </div>
     </form>
   </div>
 </section>
@@ -749,9 +638,9 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
         <p>House. Disco. Balearic. REimagined. The Sound, the Events and the Community.</p>
       </div>
       <div class="cols">
-        <div><h4>Explore</h4><ul><li><a href="#events">Events</a></li><li><a href="#mixes">Mixes</a></li><li><a href="#residents">Resident DJs</a></li><li><a href="#venues">Venues</a></li></ul></div>
-        <div><h4>Follow</h4><ul><li><a href="https://www.facebook.com/REimaginedevents" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.facebook.com/groups/2273251550140163" target="_blank" rel="noopener">Facebook group</a></li><li><a href="https://soundcloud.com/reimaginedevents" target="_blank" rel="noopener">SoundCloud</a></li></ul></div>
-        <div><h4>Contact</h4><ul><li><a href="mailto:hello@reimaginedevents.co.uk">hello@reimaginedevents.co.uk</a></li><li><a href="privacy.html">Privacy notice</a></li></ul></div>
+        <div><h4>Explore</h4><ul><li><a href="#events">Events</a></li><li><a href="#mixes">Mixes</a></li><li><a href="#residents">Residents</a></li><li><a href="#venues">Venues</a></li><li><a href="#community">Community</a></li></ul></div>
+        <div><h4>Follow</h4><ul><li><a href="https://soundcloud.com/reimaginedevents" target="_blank" rel="noopener">All mixes on SoundCloud</a></li><li><a href="https://www.facebook.com/groups/2273251550140163" target="_blank" rel="noopener">Facebook group</a></li><li><a href="https://www.facebook.com/REimaginedevents" target="_blank" rel="noopener">News on our Facebook page</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li><a href="mailto:hello@reimaginedevents.co.uk?subject=Venue%20night&amp;body=Venue%20name%3A%0D%0ATown%3A%0D%0ASpace%3A%0D%0ADate%20or%20season%20in%20mind%3A%0D%0A">Venue enquiries</a></li><li><a href="mailto:hello@reimaginedevents.co.uk?subject=Music">Music and DJs</a></li><li><a href="mailto:hello@reimaginedevents.co.uk">General enquiries</a></li><li><a href="privacy.html">Privacy notice</a></li></ul></div>
       </div>
     </div>
     <div class="fine"><span>&copy; 2026 REIMAGINED EVENTS LIMITED. Registered in England and Wales, company number 17475320.</span><span>The Sound &middot; The Events &middot; The Community</span></div>
@@ -769,29 +658,25 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
   });
   nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false')}});
 
-  /* rotating RE word */
-  var words=[
-    ['connect','Community and shared music.'],
-    ['discover','Hidden gems and overlooked classics.'],
-    ['member','Nostalgia for those who were there.'],
-    ['live','Defining musical moments, on the night.'],
-    ['wind','Journeys through house and club culture.'],
-    ['lease','New and upfront music.'],
-    ['works','Familiar favourites, reworked.'],
-    ['sident','The resident DJ series.']
-  ];
-  var w=document.getElementById('word'),note=document.getElementById('wordnote'),i=0;
-  if(!reduce){
-    setInterval(function(){
-      w.classList.add('out');
-      setTimeout(function(){
-        i=(i+1)%words.length;
-        w.textContent=words[i][0];note.textContent=words[i][1];
-        w.classList.remove('out');w.classList.add('in');
-        requestAnimationFrame(function(){requestAnimationFrame(function(){w.classList.remove('in')})});
-      },350);
-    },2600);
-  }
+  /* section carousel: swipe, arrow buttons, or left/right keys */
+  (function(){
+    var tr=document.getElementById('band-track'),items=[].slice.call(tr.children),
+        prev=document.getElementById('band-prev'),next=document.getElementById('band-next');
+    function step(){return items[0].getBoundingClientRect().width}
+    function at(){return Math.round(tr.scrollLeft/step())}
+    function last(){return items.length-Math.round(tr.clientWidth/step())}
+    function go(i){tr.scrollTo({left:i*step(),behavior:reduce?'auto':'smooth'})}
+    /* wraps round, so neither button is ever a dead end */
+    prev.addEventListener('click',function(){var i=at();go(i<=0?last():i-1)});
+    next.addEventListener('click',function(){var i=at();go(i>=last()?0:i+1)});
+    tr.addEventListener('keydown',function(e){
+      if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;
+      var k=items.indexOf(document.activeElement.parentNode);if(k<0)return;
+      e.preventDefault();
+      k=(k+(e.key==='ArrowRight'?1:-1)+items.length)%items.length;
+      items[k].firstElementChild.focus({preventScroll:true});go(Math.min(k,last()));
+    });
+  })();
 
   function pad(n){return String(n).padStart(2,'0')}
 
@@ -805,7 +690,7 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
      - Show: put "no" to hide a row. Past events hide themselves.
      - Poster: a Google Drive share link, any image URL, or img/file.jpg.
      - Button link: web link, email address or phone number.
-       Blank = "Remind me" button that scrolls to the mailing list. */
+       Blank = a "Follow for updates" button to the Facebook page. */
   var SHEET_CSV_URL='https://docs.google.com/spreadsheets/d/e/2PACX-1vSfJHyNSPgrtesX3Ute77rDsdVxnLXsS9sT9ZlCDtlz9zorH5Y-r7pHX-LHBLUMiGPLgbrBPqyA5G_D/pub?gid=92912982&single=true&output=csv';
 
   var DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
@@ -891,9 +776,9 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
   }
   function button(e,cls){
     var a=el('a',cls);
-    if(e.link){a.href=e.link;a.textContent=e.btn||'Book a table';
+    if(e.link){a.href=e.link;a.textContent=e.btn||'Find out more';
       if(/^https?:/i.test(e.link)){a.target='_blank';a.rel='noopener'}}
-    else{a.href='#join';a.textContent=e.btn||'Remind me';a.className+=' ghost'}
+    else{a.href='https://www.facebook.com/REimaginedevents';a.target='_blank';a.rel='noopener';a.textContent='Follow for updates';a.className+=' ghost'}
     return a;
   }
   function img(e){var i=el('img');i.src=e.poster;i.alt=e.title+' poster';i.loading='lazy';return i}
@@ -925,44 +810,21 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
     a.appendChild(b);return a;
   }
 
-  var cells={},cdTimer=null;
-  document.querySelectorAll('#count [data-u]').forEach(function(e){cells[e.dataset.u]=e});
-  function renderNext(e){
-    var box=document.getElementById('next'),im=document.getElementById('next-img');
-    if(e.poster){im.src=e.poster;im.alt=e.title+' poster';box.classList.remove('noimg')}
-    else box.classList.add('noimg');
-    document.getElementById('next-title').textContent=e.title;
-    document.getElementById('next-meta').textContent=[longDate(e.start),e.times,e.town].filter(Boolean).join(' · ');
-    var lab=document.getElementById('next-lab');
-    function tick(){
-      var d=e.start-Date.now();
-      if(d<=0){lab.textContent='On now';box.classList.add('live');clearInterval(cdTimer);return}
-      var s=Math.floor(d/1000);
-      cells.d.textContent=pad(Math.floor(s/86400));
-      cells.h.textContent=pad(Math.floor(s%86400/3600));
-      cells.m.textContent=pad(Math.floor(s%3600/60));
-      cells.s.textContent=pad(s%60);
-    }
-    tick();cdTimer=setInterval(tick,1000);
-    box.hidden=false;
+  /* the NYE poster in the page: retire it once the night is over */
+  var nye=document.getElementById('nye'),nyeOn=!!nye&&Date.now()<Date.parse(nye.dataset.until);
+  if(nye&&!nyeOn)nye.hidden=true;
+  function isNye(e){
+    var d=e.start;
+    return !!nye&&d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())===nye.dataset.date;
   }
+  function noEvents(){if(!nyeOn)document.getElementById('ev-msg').hidden=false}
   function showEvents(list){
     var now=Date.now();
-    list=list.filter(function(e){return e.hideAfter>now}).sort(function(a,b){return a.start-b.start});
-    var msg=document.getElementById('ev-msg');
-    if(!list.length){
-      msg.textContent='New dates are on their way. Join the list below and you’ll hear first.';
-      msg.hidden=false;return;
-    }
-    renderNext(list[0]);
-    document.getElementById('ev-feature').appendChild(renderFeature(list[0]));
-    var cards=document.getElementById('ev-cards'),pitch=cards.querySelector('.pitch');
-    list.slice(1).forEach(function(e){cards.insertBefore(renderCard(e),pitch)});
-  }
-  function eventsFailed(){
-    var msg=document.getElementById('ev-msg');
-    msg.textContent='We couldn’t load the dates just now. Follow REimagined Events on Facebook for what’s on.';
-    msg.hidden=false;
+    list=list.filter(function(e){return e.hideAfter>now&&!isNye(e)}).sort(function(a,b){return a.start-b.start});
+    if(!list.length){noEvents();return}
+    if(!nyeOn)document.getElementById('ev-feature').appendChild(renderFeature(list.shift()));
+    var cards=document.getElementById('ev-cards');
+    list.forEach(function(e){cards.appendChild(renderCard(e))});
   }
   var src=SHEET_CSV_URL||'events-sample.csv';
   fetch(src+(src.indexOf('?')<0?'?':'&')+'t='+Math.floor(Date.now()/60000),{cache:'no-store'})
@@ -977,7 +839,7 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
       }).filter(Boolean);
       showEvents(list);
     })
-    .catch(function(err){console.warn('Events could not load:',err);eventsFailed()});
+    .catch(function(err){console.warn('Events could not load:',err);noEvents()});
 
   /* ================= MIXES (from the Mixes tab of the same Sheet) =================
      Paste the Mixes tab's "Publish to web" CSV link between the quotes.
@@ -1129,7 +991,7 @@ footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);f
   })();
 
   /* ================= SIGNUP (MailerLite, "REmember" group) =================
-     The on/off switch. Leave blank and the form shows "REmember opens soon" instead.
+     The on/off switch. Leave blank and the form stays hidden.
      To switch on: from MailerLite's embedded-form code, copy the address in the
      <form action="..."> (it looks like https://assets.mailerlite.com/jsonp/123456/forms/789012/subscribe)
      and paste it between the quotes. */
